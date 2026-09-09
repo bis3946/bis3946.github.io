@@ -1,0 +1,20 @@
+{
+  "protocol": "NuN-Agent-Distro-v1",
+  "version": "1.0.1",
+  "built_at": "2026-08-12T12:25:20Z",
+  "package": "nun-node-agent-1.0.1-20260812T122520Z.tar.gz",
+  "sha256": "56d1915446314e4c5d5d768c9d002b92524f2a8dbcded6314959e10411f07f11",
+  "size_bytes": 6809,
+  "magnet": "magnet:?xt=urn:sha256:56d1915446314e4c5d5d768c9d002b92524f2a8dbcded6314959e10411f07f11&dn=nun-node-agent-1.0.1-20260812T122520Z.tar.gz&xl=6809",
+  "torrent": null,
+  "torrent_tool": null,
+  "http_paths": {
+    "latest": "/dist/nun-node-agent-latest.tar.gz",
+    "versioned": "/dist/nun-node-agent-1.0.1-20260812T122520Z.tar.gz",
+    "torrent_latest": null
+  },
+  "install": "tar xzf nun-node-agent-*.tar.gz && cd nun-node-agent-* && ./install-remote.sh",
+  "systemd": "systemctl --user enable --now nun-node-agent.service",
+  "tangle_kind": "agent_release",
+  "real_world": true
+}

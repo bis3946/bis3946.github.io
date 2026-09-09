@@ -1,0 +1,21 @@
+{
+  "status": "ONLINE",
+  "timestamp": "2026-08-12T23:11:30Z",
+  "environment": "production",
+  "domain": "nun.nexus",
+  "control_planes": {
+    "root_cc": "https://cc.nun.nexus",
+    "node_cc": "https://cc.nun.nexus/node-cc",
+    "agent_api": "https://api.nun.nexus",
+    "apply": "https://apply.nun.nexus/apply",
+    "ha_backup": "http://35.195.114.0"
+  },
+  "super_nodes": {
+    "SN0": "255512a327c88b04",
+    "SN1": "2b2dc36f6f4d2a9a",
+    "SN2": "963f99bb3164e342"
+  },
+  "note": "LOCAL DRAFT \u2014 not live until Root push",
+  "system_coherence": "SN2 dual-root + plane-split + resource mesh",
+  "total_nodes": 34
+}

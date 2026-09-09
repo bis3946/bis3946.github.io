@@ -1,0 +1,23 @@
+{
+  "protocol": "NuN-Work-Public-v1",
+  "updated_at": "2026-09-09T22:04:17Z",
+  "real_world": true,
+  "note": "Nodes must run nun_node_agent against Super Node 2 CC to ack/execute. Ledger hash alone does not execute work.",
+  "tracking": {
+    "total": 50,
+    "assigned": 0,
+    "received": 0,
+    "running": 0,
+    "done": 48,
+    "failed": 2,
+    "ack_stale": 0,
+    "active": 0
+  },
+  "open_tasks": [],
+  "agents_live": 1,
+  "agents_total": 1,
+  "pull_api": "GET https://api.nun.nexus/api/work/pull?node_hash=YOUR_HASH",
+  "agent_cc_url": "https://api.nun.nexus",
+  "agent_docs": "https://github.com/bis3946/nun-omni-mesh-onboarding",
+  "sn1_docs": "https://github.com/bis3946/nun-omni-mesh-onboarding/blob/main/SN1_VELMA.md"
+}
