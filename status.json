@@ -1,11 +1,11 @@
 {
   "status": "ONLINE",
-  "timestamp": "2026-08-09T12:11:32Z",
+  "timestamp": "2026-09-09T22:04:18Z",
   "environment": "production",
   "domain": "nun.nexus",
-  "total_nodes": 34,
-  "verified_nodes": 34,
-  "standard_nodes_count": 31,
+  "total_nodes": 37,
+  "verified_nodes": 37,
+  "standard_nodes_count": 35,
   "system_coherence": "98.9%",
   "uptime_24h": "99.99%",
   "active_alerts": 0,
@@ -177,7 +177,7 @@
   "command_center": {
     "version": "0.9.0",
     "local": "http://127.0.0.1:3960/",
-    "lan": "http://192.168.1.130:3960/",
+    "lan": "http://10.240.4.122:3960/",
     "features": [
       "dual_root",
       "sn0_qr_cold_start",
@@ -190,12 +190,12 @@
     ]
   },
   "knowledge_pulse": {
-    "updated_at": "2026-08-09T12:11:32Z",
-    "summary": "Handle lookup + skill unlock + tangle node_hash edges live",
+    "updated_at": "2026-09-09T22:04:17Z",
+    "summary": "Iteration 4 · Dual command · SN2 onboarding · Omni-Mesh Tangle · Grok skill",
     "sources": [
-      "handle-index.json",
-      "lookup/",
-      "tangle-public.json"
+      "Command Center v0.9",
+      "status.json",
+      "skills/grok-nun-node.md"
     ]
   },
   "onboarding": {

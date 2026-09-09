@@ -1,7 +1,7 @@
 {
   "ledger": "NuN Node Tangle – Public Slice",
   "version": "1.2",
-  "updated_at": "2026-08-09T12:11:32Z",
+  "updated_at": "2026-09-09T22:04:18Z",
   "privacy": "Public fields: node_hash, node_type, joined_at, contribution, status, role_function, tier_rank, capability_class, resource_band, progression_next. Full dossiers are Super Node 0 only.",
   "tier_path": [
     "Observer",
@@ -9,7 +9,7 @@
     "Guardian",
     "Architect"
   ],
-  "count": 34,
+  "count": 37,
   "nodes": [
     {
       "node_hash": "255512a327c88b04d688aa1b40b9b30788b114916f5644142b0a5c7ffbe6cb59",
@@ -23,8 +23,7 @@
       "tier_rank": 0,
       "capability_class": "governance",
       "resource_band": "advanced",
-      "progression_next": "—",
-      "handle_key": "a86d379065199f8c38f661db7057977d4b94961292a843757853e90adc2609a3"
+      "progression_next": "—"
     },
     {
       "node_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
@@ -38,8 +37,7 @@
       "tier_rank": 5,
       "capability_class": "coordination",
       "resource_band": "advanced",
-      "progression_next": "—",
-      "handle_key": "61cc8b833cb5f0b62fe9ff032f9f4f6fbb520052e03ecf206112d93eca8abff8"
+      "progression_next": "—"
     },
     {
       "node_hash": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
@@ -486,6 +484,42 @@
       "capability_class": "coordination",
       "resource_band": "advanced",
       "progression_next": "—"
+    },
+    {
+      "node_hash": "1ee027145c1687368c246335a2ab28c17d24d7be85f89312ffa293c78a082b95",
+      "node_type": "Observer",
+      "joined_at": "2026-08-09T09:36:07Z",
+      "contribution": "Observer – Mesh participation",
+      "status": "active",
+      "role_function": "Observe Mesh status and learn public skills surface",
+      "tier_rank": 1,
+      "capability_class": "ops",
+      "resource_band": "standard",
+      "progression_next": "Node Operator"
+    },
+    {
+      "node_hash": "a4e27049a0436e4aba3f757fd388d9d5ab488d8b37380efff315ce359d832fc1",
+      "node_type": "Observer",
+      "joined_at": "2026-08-28T16:59:03Z",
+      "contribution": "Observer – Mesh participation",
+      "status": "active",
+      "role_function": "Observe Mesh status and learn public skills surface",
+      "tier_rank": 1,
+      "capability_class": "general",
+      "resource_band": "standard",
+      "progression_next": "Node Operator"
+    },
+    {
+      "node_hash": "d94c42a0fe2104a60a1a7ff87679bcf8a146b4f31dcf64dce04a6940dda2b5b1",
+      "node_type": "Observer",
+      "joined_at": "2026-09-06T21:01:20Z",
+      "contribution": "Observer – Mesh participation",
+      "status": "active",
+      "role_function": "Observe Mesh status and learn public skills surface",
+      "tier_rank": 1,
+      "capability_class": "mixed:development+security+research",
+      "resource_band": "standard",
+      "progression_next": "Node Operator"
     }
   ]
 }
