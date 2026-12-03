@@ -1,1356 +1,1289 @@
 {
   "protocol": "NuN-Omni-Mesh-Tangle-v1",
-  "updated_at": "2026-08-09T12:11:51Z",
-  "tip_count_local": 372,
+  "updated_at": "2026-12-03T10:33:36Z",
+  "tip_count_local": 500,
   "tips_public": [
     {
-      "hash": "220d07bb7d55e3f5",
-      "hash_full": "220d07bb7d55e3f5f21093f9c1f1229c948939e83569e3764807d9bfc59912a0",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:19:39Z",
-      "height": 293,
-      "parents": [
-        "b2788aef5fa916297c1bc331412fad2980b28a650fe1b37f4cb3f66de4864ca2",
-        "7185cc71187bcb25cd3803e3db3f01bbfeca2077358def928888f5f34ad35f28"
-      ]
-    },
-    {
-      "hash": "f276efda6361dcf1",
-      "hash_full": "f276efda6361dcf1e151f437fc7ba0878f3d7f6acda124679b497c50d800a760",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:20:25Z",
-      "height": 294,
-      "parents": [
-        "220d07bb7d55e3f5f21093f9c1f1229c948939e83569e3764807d9bfc59912a0",
-        "b2788aef5fa916297c1bc331412fad2980b28a650fe1b37f4cb3f66de4864ca2"
-      ]
-    },
-    {
-      "hash": "afc1e8ec86368999",
-      "hash_full": "afc1e8ec863689999443ec2bc7614a1133cf128c9ab3aa3ee83cfb5a24496b6a",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:21:10Z",
-      "height": 295,
-      "parents": [
-        "f276efda6361dcf1e151f437fc7ba0878f3d7f6acda124679b497c50d800a760",
-        "220d07bb7d55e3f5f21093f9c1f1229c948939e83569e3764807d9bfc59912a0"
-      ]
-    },
-    {
-      "hash": "ead336aa38b287f6",
-      "hash_full": "ead336aa38b287f61eb5e067847869c27e05408a7df27ec8a0a0c758be9f57d9",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:21:55Z",
-      "height": 296,
-      "parents": [
-        "afc1e8ec863689999443ec2bc7614a1133cf128c9ab3aa3ee83cfb5a24496b6a",
-        "f276efda6361dcf1e151f437fc7ba0878f3d7f6acda124679b497c50d800a760"
-      ]
-    },
-    {
-      "hash": "dc3e87dcf3c40800",
-      "hash_full": "dc3e87dcf3c408005a277244b977c43ef824a57680a5f78906c0808622357e92",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:22:40Z",
-      "height": 297,
-      "parents": [
-        "ead336aa38b287f61eb5e067847869c27e05408a7df27ec8a0a0c758be9f57d9",
-        "afc1e8ec863689999443ec2bc7614a1133cf128c9ab3aa3ee83cfb5a24496b6a"
-      ]
-    },
-    {
-      "hash": "ff8220b094d644dd",
-      "hash_full": "ff8220b094d644dd3c5937c66b48bed54cce0abe02a3f8d21965d9b66d57ad3d",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:23:25Z",
-      "height": 298,
-      "parents": [
-        "dc3e87dcf3c408005a277244b977c43ef824a57680a5f78906c0808622357e92",
-        "ead336aa38b287f61eb5e067847869c27e05408a7df27ec8a0a0c758be9f57d9"
-      ]
-    },
-    {
-      "hash": "e91c8cc97a53cc88",
-      "hash_full": "e91c8cc97a53cc88709e80b12a82617d782430a1c2af03ae86380e608939106d",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:24:10Z",
-      "height": 299,
-      "parents": [
-        "ff8220b094d644dd3c5937c66b48bed54cce0abe02a3f8d21965d9b66d57ad3d",
-        "dc3e87dcf3c408005a277244b977c43ef824a57680a5f78906c0808622357e92"
-      ]
-    },
-    {
-      "hash": "1d6073c06971184c",
-      "hash_full": "1d6073c06971184ce8d4991f7d28c65a6ef5b592478fa09ea63cc8c7c83982e7",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:24:55Z",
-      "height": 300,
-      "parents": [
-        "e91c8cc97a53cc88709e80b12a82617d782430a1c2af03ae86380e608939106d",
-        "ff8220b094d644dd3c5937c66b48bed54cce0abe02a3f8d21965d9b66d57ad3d"
-      ]
-    },
-    {
-      "hash": "32cebacf00d6c7cb",
-      "hash_full": "32cebacf00d6c7cb0f28c60a96dc0bf26fc1475ec806cdc51fa33e6d583026be",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:25:40Z",
-      "height": 301,
-      "parents": [
-        "1d6073c06971184ce8d4991f7d28c65a6ef5b592478fa09ea63cc8c7c83982e7",
-        "e91c8cc97a53cc88709e80b12a82617d782430a1c2af03ae86380e608939106d"
-      ]
-    },
-    {
-      "hash": "e5d6144c002cc4b2",
-      "hash_full": "e5d6144c002cc4b286f4cef863ad7cbbbba1a0a776c76cf1d2542a55845156b2",
-      "kind": "work_assign",
-      "from": "bis3946-pc",
-      "to": "ebeb8e5f8f70dc66",
-      "from_hash": null,
-      "to_hash": null,
-      "message": "Task 9b7c2213: Task for node 2",
-      "created_at": "2026-08-09T09:26:10Z",
-      "height": 302,
-      "parents": [
-        "32cebacf00d6c7cb0f28c60a96dc0bf26fc1475ec806cdc51fa33e6d583026be",
-        "1d6073c06971184ce8d4991f7d28c65a6ef5b592478fa09ea63cc8c7c83982e7"
-      ]
-    },
-    {
-      "hash": "6a6229e29db1398d",
-      "hash_full": "6a6229e29db1398df30e192c4c33f75a9ddac42b5cd8b7908110ec5010eb515d",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:26:25Z",
-      "height": 303,
-      "parents": [
-        "e5d6144c002cc4b286f4cef863ad7cbbbba1a0a776c76cf1d2542a55845156b2",
-        "32cebacf00d6c7cb0f28c60a96dc0bf26fc1475ec806cdc51fa33e6d583026be"
-      ]
-    },
-    {
-      "hash": "c6c2ed69c1283d64",
-      "hash_full": "c6c2ed69c1283d6422a7e587b22f0b0f49036dd35a14e0c5382acd20e3da4f94",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:27:10Z",
-      "height": 304,
-      "parents": [
-        "6a6229e29db1398df30e192c4c33f75a9ddac42b5cd8b7908110ec5010eb515d",
-        "e5d6144c002cc4b286f4cef863ad7cbbbba1a0a776c76cf1d2542a55845156b2"
-      ]
-    },
-    {
-      "hash": "e9ebbbf0d06cfdc6",
-      "hash_full": "e9ebbbf0d06cfdc63942ae721a95917c5b505104fcc16197dad8d2fa028d1733",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:27:56Z",
-      "height": 305,
-      "parents": [
-        "c6c2ed69c1283d6422a7e587b22f0b0f49036dd35a14e0c5382acd20e3da4f94",
-        "6a6229e29db1398df30e192c4c33f75a9ddac42b5cd8b7908110ec5010eb515d"
-      ]
-    },
-    {
-      "hash": "272370eb324aed65",
-      "hash_full": "272370eb324aed65b969a680db881048c952a25a37e73a66a900140cf4ff7bcc",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:28:41Z",
-      "height": 306,
-      "parents": [
-        "e9ebbbf0d06cfdc63942ae721a95917c5b505104fcc16197dad8d2fa028d1733",
-        "c6c2ed69c1283d6422a7e587b22f0b0f49036dd35a14e0c5382acd20e3da4f94"
-      ]
-    },
-    {
-      "hash": "b1d7d03fb6ad9e3e",
-      "hash_full": "b1d7d03fb6ad9e3efe14001c71ef9f967e5d2f8527a6672a9b2a38aa60594815",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:29:26Z",
-      "height": 307,
-      "parents": [
-        "272370eb324aed65b969a680db881048c952a25a37e73a66a900140cf4ff7bcc",
-        "e9ebbbf0d06cfdc63942ae721a95917c5b505104fcc16197dad8d2fa028d1733"
-      ]
-    },
-    {
-      "hash": "ac5307dbe7e37d82",
-      "hash_full": "ac5307dbe7e37d82d97f2db125ed7e1e026fe48ae168e7181ac4c59ed602635a",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:30:11Z",
-      "height": 308,
-      "parents": [
-        "b1d7d03fb6ad9e3efe14001c71ef9f967e5d2f8527a6672a9b2a38aa60594815",
-        "272370eb324aed65b969a680db881048c952a25a37e73a66a900140cf4ff7bcc"
-      ]
-    },
-    {
-      "hash": "98916bbbd42d0d96",
-      "hash_full": "98916bbbd42d0d968ec9c5731440b7e9cd2701bb04fb8d61470db012c41b257b",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:30:56Z",
-      "height": 309,
-      "parents": [
-        "ac5307dbe7e37d82d97f2db125ed7e1e026fe48ae168e7181ac4c59ed602635a",
-        "b1d7d03fb6ad9e3efe14001c71ef9f967e5d2f8527a6672a9b2a38aa60594815"
-      ]
-    },
-    {
-      "hash": "295980e91269a3f7",
-      "hash_full": "295980e91269a3f7fc80182be0c3a828993b817b4dde7133c6c96b2a286a41b2",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:31:41Z",
-      "height": 310,
-      "parents": [
-        "98916bbbd42d0d968ec9c5731440b7e9cd2701bb04fb8d61470db012c41b257b",
-        "ac5307dbe7e37d82d97f2db125ed7e1e026fe48ae168e7181ac4c59ed602635a"
-      ]
-    },
-    {
-      "hash": "36269231112c9d04",
-      "hash_full": "36269231112c9d04f96b09351dadafa9c7c18ae6905b6261c88a2f2faf070a52",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:32:26Z",
-      "height": 311,
-      "parents": [
-        "295980e91269a3f7fc80182be0c3a828993b817b4dde7133c6c96b2a286a41b2",
-        "98916bbbd42d0d968ec9c5731440b7e9cd2701bb04fb8d61470db012c41b257b"
-      ]
-    },
-    {
-      "hash": "035700d0e828e016",
-      "hash_full": "035700d0e828e016a0a46151101b29468617b8f6a7863f508c6a43ef3668b718",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:33:11Z",
-      "height": 312,
-      "parents": [
-        "36269231112c9d04f96b09351dadafa9c7c18ae6905b6261c88a2f2faf070a52",
-        "295980e91269a3f7fc80182be0c3a828993b817b4dde7133c6c96b2a286a41b2"
-      ]
-    },
-    {
-      "hash": "c83408ae66fe3c32",
-      "hash_full": "c83408ae66fe3c325b080eb814f0a02ae0fc31d80e00e6f1b854601084a6affa",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:33:56Z",
-      "height": 313,
-      "parents": [
-        "035700d0e828e016a0a46151101b29468617b8f6a7863f508c6a43ef3668b718",
-        "36269231112c9d04f96b09351dadafa9c7c18ae6905b6261c88a2f2faf070a52"
-      ]
-    },
-    {
-      "hash": "d909ced63c8b3520",
-      "hash_full": "d909ced63c8b352076b3a5b40afd6af5feec0d3591bd5b21f1b86866d7a4768b",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:34:41Z",
-      "height": 314,
-      "parents": [
-        "c83408ae66fe3c325b080eb814f0a02ae0fc31d80e00e6f1b854601084a6affa",
-        "035700d0e828e016a0a46151101b29468617b8f6a7863f508c6a43ef3668b718"
-      ]
-    },
-    {
-      "hash": "963fec53937826e2",
-      "hash_full": "963fec53937826e2a961f7addf845013e03f5ecdd06e1b545f56cdaabb6b9516",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:35:27Z",
-      "height": 315,
-      "parents": [
-        "d909ced63c8b352076b3a5b40afd6af5feec0d3591bd5b21f1b86866d7a4768b",
-        "c83408ae66fe3c325b080eb814f0a02ae0fc31d80e00e6f1b854601084a6affa"
-      ]
-    },
-    {
-      "hash": "da2fcbead2acc5ef",
-      "hash_full": "da2fcbead2acc5efdb767e59a4df0b3c92084fbdfe4f86dfa7071a14bf9c4af8",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:36:12Z",
-      "height": 316,
-      "parents": [
-        "963fec53937826e2a961f7addf845013e03f5ecdd06e1b545f56cdaabb6b9516",
-        "d909ced63c8b352076b3a5b40afd6af5feec0d3591bd5b21f1b86866d7a4768b"
-      ]
-    },
-    {
-      "hash": "b67b57322dd685c8",
-      "hash_full": "b67b57322dd685c8597756a777c3c4c528c8e4ee36b8a8e525be552d68f70a04",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:36:57Z",
-      "height": 317,
-      "parents": [
-        "da2fcbead2acc5efdb767e59a4df0b3c92084fbdfe4f86dfa7071a14bf9c4af8",
-        "963fec53937826e2a961f7addf845013e03f5ecdd06e1b545f56cdaabb6b9516"
-      ]
-    },
-    {
-      "hash": "220973cbca7dda48",
-      "hash_full": "220973cbca7dda480102657cb3bc6cefb9eaa235b39a71e16291a04b0f604286",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:37:42Z",
-      "height": 318,
-      "parents": [
-        "b67b57322dd685c8597756a777c3c4c528c8e4ee36b8a8e525be552d68f70a04",
-        "da2fcbead2acc5efdb767e59a4df0b3c92084fbdfe4f86dfa7071a14bf9c4af8"
-      ]
-    },
-    {
-      "hash": "51921f4793b07cfa",
-      "hash_full": "51921f4793b07cfa741479156cf620e9db9f3efe7d35f4c8bea12a266182c29a",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:38:27Z",
-      "height": 319,
-      "parents": [
-        "220973cbca7dda480102657cb3bc6cefb9eaa235b39a71e16291a04b0f604286",
-        "b67b57322dd685c8597756a777c3c4c528c8e4ee36b8a8e525be552d68f70a04"
-      ]
-    },
-    {
-      "hash": "88ef6bb523108cfd",
-      "hash_full": "88ef6bb523108cfd56b5ca04a955a3918e9dfb361d6093fee8fe97b556680ace",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:39:12Z",
-      "height": 320,
-      "parents": [
-        "51921f4793b07cfa741479156cf620e9db9f3efe7d35f4c8bea12a266182c29a",
-        "220973cbca7dda480102657cb3bc6cefb9eaa235b39a71e16291a04b0f604286"
-      ]
-    },
-    {
-      "hash": "e5c3b5ff5a6100c7",
-      "hash_full": "e5c3b5ff5a6100c79229efc7525dd564497cd628a73966af16cc56ef6a61eb3e",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:39:57Z",
-      "height": 321,
-      "parents": [
-        "88ef6bb523108cfd56b5ca04a955a3918e9dfb361d6093fee8fe97b556680ace",
-        "51921f4793b07cfa741479156cf620e9db9f3efe7d35f4c8bea12a266182c29a"
-      ]
-    },
-    {
-      "hash": "d1e5e91b31d62f4a",
-      "hash_full": "d1e5e91b31d62f4adb7610bbeda84720a93a169acc952d3efe0dd3cff3120e21",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:40:42Z",
-      "height": 322,
-      "parents": [
-        "e5c3b5ff5a6100c79229efc7525dd564497cd628a73966af16cc56ef6a61eb3e",
-        "88ef6bb523108cfd56b5ca04a955a3918e9dfb361d6093fee8fe97b556680ace"
-      ]
-    },
-    {
-      "hash": "893e6faddf2dd7a0",
-      "hash_full": "893e6faddf2dd7a03a17a91cba1f5b1bad5e7dd214def57a315a3bec9b119663",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:41:27Z",
-      "height": 323,
-      "parents": [
-        "d1e5e91b31d62f4adb7610bbeda84720a93a169acc952d3efe0dd3cff3120e21",
-        "e5c3b5ff5a6100c79229efc7525dd564497cd628a73966af16cc56ef6a61eb3e"
-      ]
-    },
-    {
-      "hash": "9a708175e4b56c8e",
-      "hash_full": "9a708175e4b56c8e2d2b59d5af4101117faf913edea6aec39b0dd43c6bea7112",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:42:12Z",
-      "height": 324,
-      "parents": [
-        "893e6faddf2dd7a03a17a91cba1f5b1bad5e7dd214def57a315a3bec9b119663",
-        "d1e5e91b31d62f4adb7610bbeda84720a93a169acc952d3efe0dd3cff3120e21"
-      ]
-    },
-    {
-      "hash": "7d007b3a86879992",
-      "hash_full": "7d007b3a868799927e31c334b42d026cc832d6d54c6ae8e08ba2fb04de811fa2",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:42:57Z",
-      "height": 325,
-      "parents": [
-        "9a708175e4b56c8e2d2b59d5af4101117faf913edea6aec39b0dd43c6bea7112",
-        "893e6faddf2dd7a03a17a91cba1f5b1bad5e7dd214def57a315a3bec9b119663"
-      ]
-    },
-    {
-      "hash": "74e926a0166383b1",
-      "hash_full": "74e926a0166383b153ece2e11e78795e09b463ece71fc21e55421c10803336b3",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:43:43Z",
-      "height": 326,
-      "parents": [
-        "7d007b3a868799927e31c334b42d026cc832d6d54c6ae8e08ba2fb04de811fa2",
-        "9a708175e4b56c8e2d2b59d5af4101117faf913edea6aec39b0dd43c6bea7112"
-      ]
-    },
-    {
-      "hash": "6a57e1a3df944359",
-      "hash_full": "6a57e1a3df9443591684bbb62841d49d4c02796b50f94ec77db7cf49665e6ff0",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:44:28Z",
-      "height": 327,
-      "parents": [
-        "74e926a0166383b153ece2e11e78795e09b463ece71fc21e55421c10803336b3",
-        "7d007b3a868799927e31c334b42d026cc832d6d54c6ae8e08ba2fb04de811fa2"
-      ]
-    },
-    {
-      "hash": "459d90687aaa9ef6",
-      "hash_full": "459d90687aaa9ef6d5a6c35066303f5a2efd0008b8cad4f816e67d1b230a504f",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:45:13Z",
-      "height": 328,
-      "parents": [
-        "6a57e1a3df9443591684bbb62841d49d4c02796b50f94ec77db7cf49665e6ff0",
-        "74e926a0166383b153ece2e11e78795e09b463ece71fc21e55421c10803336b3"
-      ]
-    },
-    {
-      "hash": "e12066f39ab1c627",
-      "hash_full": "e12066f39ab1c6270fb112bf11b4f55fb6c1578a1993d79bf29534dd3cb0111f",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:45:58Z",
-      "height": 329,
-      "parents": [
-        "459d90687aaa9ef6d5a6c35066303f5a2efd0008b8cad4f816e67d1b230a504f",
-        "6a57e1a3df9443591684bbb62841d49d4c02796b50f94ec77db7cf49665e6ff0"
-      ]
-    },
-    {
-      "hash": "c7128a2e54190ab8",
-      "hash_full": "c7128a2e54190ab89871d4465d031823f99f6f8fae9009cf515ae986fcc4f734",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:46:43Z",
-      "height": 330,
-      "parents": [
-        "e12066f39ab1c6270fb112bf11b4f55fb6c1578a1993d79bf29534dd3cb0111f",
-        "459d90687aaa9ef6d5a6c35066303f5a2efd0008b8cad4f816e67d1b230a504f"
-      ]
-    },
-    {
-      "hash": "ef031eaa35ebf781",
-      "hash_full": "ef031eaa35ebf7819830179495ea9daa1a64c888bc1e6729ab0601045fbcb85f",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:47:28Z",
-      "height": 331,
-      "parents": [
-        "c7128a2e54190ab89871d4465d031823f99f6f8fae9009cf515ae986fcc4f734",
-        "e12066f39ab1c6270fb112bf11b4f55fb6c1578a1993d79bf29534dd3cb0111f"
-      ]
-    },
-    {
-      "hash": "38936a280087a01a",
-      "hash_full": "38936a280087a01a556a66c7ae55e7e1a0b1ab717fb6cf2977622bc7b84333fd",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:48:13Z",
-      "height": 332,
-      "parents": [
-        "ef031eaa35ebf7819830179495ea9daa1a64c888bc1e6729ab0601045fbcb85f",
-        "c7128a2e54190ab89871d4465d031823f99f6f8fae9009cf515ae986fcc4f734"
-      ]
-    },
-    {
-      "hash": "e82c9c3518df9247",
-      "hash_full": "e82c9c3518df9247a8154824aa1b5a66827fa90798556797d87879d6894ea069",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:48:58Z",
-      "height": 333,
-      "parents": [
-        "38936a280087a01a556a66c7ae55e7e1a0b1ab717fb6cf2977622bc7b84333fd",
-        "ef031eaa35ebf7819830179495ea9daa1a64c888bc1e6729ab0601045fbcb85f"
-      ]
-    },
-    {
-      "hash": "bf7329f1a2d75cc7",
-      "hash_full": "bf7329f1a2d75cc71620a628fe44e3e32c32faa0b5c8d0a88b966ef6bbe981a8",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:49:43Z",
-      "height": 334,
-      "parents": [
-        "e82c9c3518df9247a8154824aa1b5a66827fa90798556797d87879d6894ea069",
-        "38936a280087a01a556a66c7ae55e7e1a0b1ab717fb6cf2977622bc7b84333fd"
-      ]
-    },
-    {
-      "hash": "9a70e736142da1d5",
-      "hash_full": "9a70e736142da1d5b6c49fc3d161423806374474c0af5433fc226226d79090c7",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:50:28Z",
-      "height": 335,
-      "parents": [
-        "bf7329f1a2d75cc71620a628fe44e3e32c32faa0b5c8d0a88b966ef6bbe981a8",
-        "e82c9c3518df9247a8154824aa1b5a66827fa90798556797d87879d6894ea069"
-      ]
-    },
-    {
-      "hash": "2579eedf9d663e22",
-      "hash_full": "2579eedf9d663e2277ccb17a3965825a5dd3d7a16431610f4de8519da4729621",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:51:14Z",
-      "height": 336,
-      "parents": [
-        "9a70e736142da1d5b6c49fc3d161423806374474c0af5433fc226226d79090c7",
-        "bf7329f1a2d75cc71620a628fe44e3e32c32faa0b5c8d0a88b966ef6bbe981a8"
-      ]
-    },
-    {
-      "hash": "e8fd18b488af99dd",
-      "hash_full": "e8fd18b488af99dda5737ae8f7822ca2ca6c9d1a3fd49d11da593e847f97d1ac",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:51:59Z",
-      "height": 337,
-      "parents": [
-        "2579eedf9d663e2277ccb17a3965825a5dd3d7a16431610f4de8519da4729621",
-        "9a70e736142da1d5b6c49fc3d161423806374474c0af5433fc226226d79090c7"
-      ]
-    },
-    {
-      "hash": "5a06416540964d10",
-      "hash_full": "5a06416540964d1054b5c6af6c0ca1b930dda3b48165582de4eb5c533caf0a0c",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:52:44Z",
-      "height": 338,
-      "parents": [
-        "e8fd18b488af99dda5737ae8f7822ca2ca6c9d1a3fd49d11da593e847f97d1ac",
-        "2579eedf9d663e2277ccb17a3965825a5dd3d7a16431610f4de8519da4729621"
-      ]
-    },
-    {
-      "hash": "8cf4b0aa046c7c71",
-      "hash_full": "8cf4b0aa046c7c710c23ecff80fa4beaab5d64bdee98986268df57c0d0e76a2f",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:53:29Z",
-      "height": 339,
-      "parents": [
-        "5a06416540964d1054b5c6af6c0ca1b930dda3b48165582de4eb5c533caf0a0c",
-        "e8fd18b488af99dda5737ae8f7822ca2ca6c9d1a3fd49d11da593e847f97d1ac"
-      ]
-    },
-    {
-      "hash": "e3fd231f92582fd5",
-      "hash_full": "e3fd231f92582fd553ea7313db188d3fbf6cdcd27706d88690ede82aa729692c",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:54:14Z",
-      "height": 340,
-      "parents": [
-        "8cf4b0aa046c7c710c23ecff80fa4beaab5d64bdee98986268df57c0d0e76a2f",
-        "5a06416540964d1054b5c6af6c0ca1b930dda3b48165582de4eb5c533caf0a0c"
-      ]
-    },
-    {
-      "hash": "c334a166fab362f7",
-      "hash_full": "c334a166fab362f7456ffbc5bd3c4c23d6442b894fd6a2f4dbb7c5aafa5e03b3",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:54:59Z",
-      "height": 341,
-      "parents": [
-        "e3fd231f92582fd553ea7313db188d3fbf6cdcd27706d88690ede82aa729692c",
-        "8cf4b0aa046c7c710c23ecff80fa4beaab5d64bdee98986268df57c0d0e76a2f"
-      ]
-    },
-    {
-      "hash": "85d8931b08499cb6",
-      "hash_full": "85d8931b08499cb689e9ca915200bd5a7c98491142bc1badc9ab788f7e83dda2",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:55:44Z",
-      "height": 342,
-      "parents": [
-        "c334a166fab362f7456ffbc5bd3c4c23d6442b894fd6a2f4dbb7c5aafa5e03b3",
-        "e3fd231f92582fd553ea7313db188d3fbf6cdcd27706d88690ede82aa729692c"
-      ]
-    },
-    {
-      "hash": "04b42a94f7d78c4b",
-      "hash_full": "04b42a94f7d78c4ba37fc3a9dafc34362afca8afeffe0748ff16abecbfd83d75",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:56:29Z",
-      "height": 343,
-      "parents": [
-        "85d8931b08499cb689e9ca915200bd5a7c98491142bc1badc9ab788f7e83dda2",
-        "c334a166fab362f7456ffbc5bd3c4c23d6442b894fd6a2f4dbb7c5aafa5e03b3"
-      ]
-    },
-    {
-      "hash": "271970b8a389542a",
-      "hash_full": "271970b8a389542ab468ecc4bf2cc896e88f9b6ffdfa0c8f403905a9e440adf9",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:57:14Z",
-      "height": 344,
-      "parents": [
-        "04b42a94f7d78c4ba37fc3a9dafc34362afca8afeffe0748ff16abecbfd83d75",
-        "85d8931b08499cb689e9ca915200bd5a7c98491142bc1badc9ab788f7e83dda2"
-      ]
-    },
-    {
-      "hash": "7842335abd1d59ac",
-      "hash_full": "7842335abd1d59ac2d987189ca88fd49486eda857b3b59c118a8b83b4a331ba6",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:58:00Z",
-      "height": 345,
-      "parents": [
-        "271970b8a389542ab468ecc4bf2cc896e88f9b6ffdfa0c8f403905a9e440adf9",
-        "04b42a94f7d78c4ba37fc3a9dafc34362afca8afeffe0748ff16abecbfd83d75"
-      ]
-    },
-    {
-      "hash": "a5904ac5b8f71b30",
-      "hash_full": "a5904ac5b8f71b30453c3b7be0978dc937b217229b88b63d10cec6578097b88c",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:58:45Z",
-      "height": 346,
-      "parents": [
-        "7842335abd1d59ac2d987189ca88fd49486eda857b3b59c118a8b83b4a331ba6",
-        "271970b8a389542ab468ecc4bf2cc896e88f9b6ffdfa0c8f403905a9e440adf9"
-      ]
-    },
-    {
-      "hash": "873f4cbee0832ae6",
-      "hash_full": "873f4cbee0832ae657b5105afcc7ca6bb07604768c24bd2561f1021674668436",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T09:59:30Z",
-      "height": 347,
-      "parents": [
-        "a5904ac5b8f71b30453c3b7be0978dc937b217229b88b63d10cec6578097b88c",
-        "7842335abd1d59ac2d987189ca88fd49486eda857b3b59c118a8b83b4a331ba6"
-      ]
-    },
-    {
-      "hash": "142372b26df72c63",
-      "hash_full": "142372b26df72c63d383650c835ddbf591cf8a49c0761833cb4a2563bd5b7370",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:00:15Z",
-      "height": 348,
-      "parents": [
-        "873f4cbee0832ae657b5105afcc7ca6bb07604768c24bd2561f1021674668436",
-        "a5904ac5b8f71b30453c3b7be0978dc937b217229b88b63d10cec6578097b88c"
-      ]
-    },
-    {
-      "hash": "c0d9462f71ac2852",
-      "hash_full": "c0d9462f71ac2852cc8c94ee926eac832b16ac197ea7755600dcf1e85fd4de18",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:01:00Z",
-      "height": 349,
-      "parents": [
-        "142372b26df72c63d383650c835ddbf591cf8a49c0761833cb4a2563bd5b7370",
-        "873f4cbee0832ae657b5105afcc7ca6bb07604768c24bd2561f1021674668436"
-      ]
-    },
-    {
-      "hash": "59cd4d32cecfb7c5",
-      "hash_full": "59cd4d32cecfb7c53f91486ade445dc3cf806fcabca812ab54ad93cedf09b474",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:01:45Z",
-      "height": 350,
-      "parents": [
-        "c0d9462f71ac2852cc8c94ee926eac832b16ac197ea7755600dcf1e85fd4de18",
-        "142372b26df72c63d383650c835ddbf591cf8a49c0761833cb4a2563bd5b7370"
-      ]
-    },
-    {
-      "hash": "cf7b415b2edb0057",
-      "hash_full": "cf7b415b2edb0057785fecf8f091cbdeacda5926819b78584ed3631984010624",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:02:30Z",
-      "height": 351,
-      "parents": [
-        "59cd4d32cecfb7c53f91486ade445dc3cf806fcabca812ab54ad93cedf09b474",
-        "c0d9462f71ac2852cc8c94ee926eac832b16ac197ea7755600dcf1e85fd4de18"
-      ]
-    },
-    {
-      "hash": "a2b70b170a45ba15",
-      "hash_full": "a2b70b170a45ba150541862850e4a7466c27fb11f54cb25a5fe6c81f6d2a1d96",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:03:15Z",
-      "height": 352,
-      "parents": [
-        "cf7b415b2edb0057785fecf8f091cbdeacda5926819b78584ed3631984010624",
-        "59cd4d32cecfb7c53f91486ade445dc3cf806fcabca812ab54ad93cedf09b474"
-      ]
-    },
-    {
-      "hash": "623ad032d8b730be",
-      "hash_full": "623ad032d8b730bed6effc909bd34b2cda15d1e0e2aa45b8d528eaf72d98d333",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:04:00Z",
-      "height": 353,
-      "parents": [
-        "a2b70b170a45ba150541862850e4a7466c27fb11f54cb25a5fe6c81f6d2a1d96",
-        "cf7b415b2edb0057785fecf8f091cbdeacda5926819b78584ed3631984010624"
-      ]
-    },
-    {
-      "hash": "9e66a0b62fe50617",
-      "hash_full": "9e66a0b62fe5061721bde3d65ad5aa590501c0105296115af52df29385dea9e5",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:04:45Z",
-      "height": 354,
-      "parents": [
-        "623ad032d8b730bed6effc909bd34b2cda15d1e0e2aa45b8d528eaf72d98d333",
-        "a2b70b170a45ba150541862850e4a7466c27fb11f54cb25a5fe6c81f6d2a1d96"
-      ]
-    },
-    {
-      "hash": "c8e50cbb090bb84a",
-      "hash_full": "c8e50cbb090bb84adc45dc231476a2c7c3f958dfef01e4f6d9006d1be8937847",
-      "kind": "heartbeat",
-      "from": "bis3946-pc",
-      "to": null,
-      "from_hash": null,
-      "to_hash": null,
-      "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T10:05:30Z",
-      "height": 355,
-      "parents": [
-        "9e66a0b62fe5061721bde3d65ad5aa590501c0105296115af52df29385dea9e5",
-        "623ad032d8b730bed6effc909bd34b2cda15d1e0e2aa45b8d528eaf72d98d333"
-      ]
-    },
-    {
-      "hash": "1d3294755ba4a883",
-      "hash_full": "1d3294755ba4a883be6c5755b65d67d296e9709d5c64bf2bb823f379fbaa6226",
+      "hash": "25c8798c6604b390",
+      "hash_full": "25c8798c6604b3907cb2640412de3a9c4547b3582a4592aebee184ca4f788644",
       "kind": "heartbeat",
       "from": "bis3946-pc",
       "to": null,
       "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
       "to_hash": null,
       "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 356,
+      "created_at": "2026-12-01T18:21:18Z",
+      "height": 16726,
       "parents": [
-        "c8e50cbb090bb84adc45dc231476a2c7c3f958dfef01e4f6d9006d1be8937847",
-        "9e66a0b62fe5061721bde3d65ad5aa590501c0105296115af52df29385dea9e5"
+        "f0b2b2e0335fa7da7b9577d575361faeca997838acf0f9598f4aa9d31f411600",
+        "2c30d22ec5165fe9a62f9f8bd2b790deabdff71c32fe0a2b56ef04f202aea933"
       ]
     },
     {
-      "hash": "9045ac0558636b52",
-      "hash_full": "9045ac0558636b52450203b140c5c9f6187bb9ee176b80bc398d136e2019b901",
+      "hash": "bf34b8341819b844",
+      "hash_full": "bf34b8341819b8443180b47405fd4ac5420ec61960c8ecf5a792f8a82158d8af",
       "kind": "health",
-      "from": "root",
-      "to": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "from_hash": "255512a327c88b04d688aa1b40b9b30788b114916f5644142b0a5c7ffbe6cb59",
-      "to_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "message": "Root↔Super dual-command pulse",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 357,
-      "parents": [
-        "1d3294755ba4a883be6c5755b65d67d296e9709d5c64bf2bb823f379fbaa6226",
-        "c8e50cbb090bb84adc45dc231476a2c7c3f958dfef01e4f6d9006d1be8937847"
-      ]
-    },
-    {
-      "hash": "def43470b04b62ee",
-      "hash_full": "def43470b04b62ee914f8cdc71d1c16e20117a56d8aad6c50d0cc69f283e1189",
-      "kind": "work_assign",
-      "from": "sn",
-      "to": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
-      "from_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "to_hash": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
-      "message": "Capability task signal #1",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 358,
-      "parents": [
-        "9045ac0558636b52450203b140c5c9f6187bb9ee176b80bc398d136e2019b901",
-        "1d3294755ba4a883be6c5755b65d67d296e9709d5c64bf2bb823f379fbaa6226"
-      ]
-    },
-    {
-      "hash": "8cbd82e9d0b11717",
-      "hash_full": "8cbd82e9d0b11717ff8dc3bc1fc7a5767f165aa1ff67f760f48c2b9c0fd91a23",
-      "kind": "work_ack",
-      "from": "ebeb8e5f8f70",
-      "to": "sn",
-      "from_hash": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
-      "to_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "message": "Node ack #1",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 359,
-      "parents": [
-        "def43470b04b62ee914f8cdc71d1c16e20117a56d8aad6c50d0cc69f283e1189",
-        "9045ac0558636b52450203b140c5c9f6187bb9ee176b80bc398d136e2019b901"
-      ]
-    },
-    {
-      "hash": "57036ed4f4ba0f96",
-      "hash_full": "57036ed4f4ba0f9693e41a8a3038f177e2794e517a98fc811f1fc6917a742855",
-      "kind": "work_assign",
-      "from": "sn",
-      "to": "d67c04f6963da919970996ff145dc34e3ecaa045df6170acc7c0a13451ebc7e6",
-      "from_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "to_hash": "d67c04f6963da919970996ff145dc34e3ecaa045df6170acc7c0a13451ebc7e6",
-      "message": "Capability task signal #2",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 360,
-      "parents": [
-        "8cbd82e9d0b11717ff8dc3bc1fc7a5767f165aa1ff67f760f48c2b9c0fd91a23",
-        "def43470b04b62ee914f8cdc71d1c16e20117a56d8aad6c50d0cc69f283e1189"
-      ]
-    },
-    {
-      "hash": "1042070c0d09b121",
-      "hash_full": "1042070c0d09b121072362e29193b38de8ed38013a9d26d8fcb555046a46089e",
-      "kind": "work_ack",
-      "from": "d67c04f6963d",
-      "to": "sn",
-      "from_hash": "d67c04f6963da919970996ff145dc34e3ecaa045df6170acc7c0a13451ebc7e6",
-      "to_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "message": "Node ack #2",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 361,
-      "parents": [
-        "57036ed4f4ba0f9693e41a8a3038f177e2794e517a98fc811f1fc6917a742855",
-        "8cbd82e9d0b11717ff8dc3bc1fc7a5767f165aa1ff67f760f48c2b9c0fd91a23"
-      ]
-    },
-    {
-      "hash": "f71a0d601ea5f1a3",
-      "hash_full": "f71a0d601ea5f1a3349d3252faf17ca2138f3ce8e984cd6857153677a0ac1866",
-      "kind": "work_assign",
-      "from": "sn",
-      "to": "32501a0c80bae66be0a3a1b99b4841545221798d893e1461c84b6d3de32b4adb",
-      "from_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "to_hash": "32501a0c80bae66be0a3a1b99b4841545221798d893e1461c84b6d3de32b4adb",
-      "message": "Capability task signal #3",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 362,
-      "parents": [
-        "1042070c0d09b121072362e29193b38de8ed38013a9d26d8fcb555046a46089e",
-        "57036ed4f4ba0f9693e41a8a3038f177e2794e517a98fc811f1fc6917a742855"
-      ]
-    },
-    {
-      "hash": "dfc76389239448aa",
-      "hash_full": "dfc76389239448aa5b4b090f26b77052434adcd08f09a939fba94afdd3082982",
-      "kind": "work_ack",
-      "from": "32501a0c80ba",
-      "to": "sn",
-      "from_hash": "32501a0c80bae66be0a3a1b99b4841545221798d893e1461c84b6d3de32b4adb",
-      "to_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "message": "Node ack #3",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 363,
-      "parents": [
-        "f71a0d601ea5f1a3349d3252faf17ca2138f3ce8e984cd6857153677a0ac1866",
-        "1042070c0d09b121072362e29193b38de8ed38013a9d26d8fcb555046a46089e"
-      ]
-    },
-    {
-      "hash": "2a0a81c0ebf516df",
-      "hash_full": "2a0a81c0ebf516df86544dcef625359a511da8654fc708057c6e90592060fc4f",
-      "kind": "work_assign",
-      "from": "sn",
-      "to": "c64ce8f34ef6de4b2f1ce01de179921c3bb2716bf9f6244d6b912473d0c26960",
-      "from_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "to_hash": "c64ce8f34ef6de4b2f1ce01de179921c3bb2716bf9f6244d6b912473d0c26960",
-      "message": "Capability task signal #4",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 364,
-      "parents": [
-        "dfc76389239448aa5b4b090f26b77052434adcd08f09a939fba94afdd3082982",
-        "f71a0d601ea5f1a3349d3252faf17ca2138f3ce8e984cd6857153677a0ac1866"
-      ]
-    },
-    {
-      "hash": "894b05bb64c73c8c",
-      "hash_full": "894b05bb64c73c8c5974f94cf64d4e1ec1d84ef4c6f654a461a8bcb113f3f5c7",
-      "kind": "work_ack",
-      "from": "c64ce8f34ef6",
-      "to": "sn",
-      "from_hash": "c64ce8f34ef6de4b2f1ce01de179921c3bb2716bf9f6244d6b912473d0c26960",
-      "to_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "message": "Node ack #4",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 365,
-      "parents": [
-        "2a0a81c0ebf516df86544dcef625359a511da8654fc708057c6e90592060fc4f",
-        "dfc76389239448aa5b4b090f26b77052434adcd08f09a939fba94afdd3082982"
-      ]
-    },
-    {
-      "hash": "c6336d8dffbed1e4",
-      "hash_full": "c6336d8dffbed1e4fa7ad3efe4291f23424ec8f779baeba8f0c7274c22099ab2",
-      "kind": "work_assign",
-      "from": "sn",
-      "to": "089c23a5b8fa2c987c6b998d6d8552ae7c913a51b8b0bbeef279de6edd81e1eb",
-      "from_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "to_hash": "089c23a5b8fa2c987c6b998d6d8552ae7c913a51b8b0bbeef279de6edd81e1eb",
-      "message": "Capability task signal #5",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 366,
-      "parents": [
-        "894b05bb64c73c8c5974f94cf64d4e1ec1d84ef4c6f654a461a8bcb113f3f5c7",
-        "2a0a81c0ebf516df86544dcef625359a511da8654fc708057c6e90592060fc4f"
-      ]
-    },
-    {
-      "hash": "a55444565d75812a",
-      "hash_full": "a55444565d75812a15e201094ec457f33ccc8add88694d49740d0009160e361e",
-      "kind": "work_ack",
-      "from": "089c23a5b8fa",
-      "to": "sn",
-      "from_hash": "089c23a5b8fa2c987c6b998d6d8552ae7c913a51b8b0bbeef279de6edd81e1eb",
-      "to_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "message": "Node ack #5",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 367,
-      "parents": [
-        "c6336d8dffbed1e4fa7ad3efe4291f23424ec8f779baeba8f0c7274c22099ab2",
-        "894b05bb64c73c8c5974f94cf64d4e1ec1d84ef4c6f654a461a8bcb113f3f5c7"
-      ]
-    },
-    {
-      "hash": "ba109a6bba8140eb",
-      "hash_full": "ba109a6bba8140eb524b3317ce0f948b673f7eddfd113aa9fabd66da6d615323",
-      "kind": "heartbeat",
-      "from": "ebeb8e5f8f70",
+      "from": "bis3946-pc",
       "to": null,
-      "from_hash": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
+      "from_hash": null,
       "to_hash": null,
-      "message": "node heartbeat",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 368,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:25:48Z",
+      "height": 16727,
       "parents": [
-        "a55444565d75812a15e201094ec457f33ccc8add88694d49740d0009160e361e",
-        "c6336d8dffbed1e4fa7ad3efe4291f23424ec8f779baeba8f0c7274c22099ab2"
+        "25c8798c6604b3907cb2640412de3a9c4547b3582a4592aebee184ca4f788644",
+        "f0b2b2e0335fa7da7b9577d575361faeca997838acf0f9598f4aa9d31f411600"
       ]
     },
     {
-      "hash": "0d9755c1850d9180",
-      "hash_full": "0d9755c1850d918030c7a7226a8863d18d4fa64de11e0d36fb6881eff29f0bfc",
-      "kind": "heartbeat",
-      "from": "d67c04f6963d",
-      "to": null,
-      "from_hash": "d67c04f6963da919970996ff145dc34e3ecaa045df6170acc7c0a13451ebc7e6",
-      "to_hash": null,
-      "message": "node heartbeat",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 369,
-      "parents": [
-        "ba109a6bba8140eb524b3317ce0f948b673f7eddfd113aa9fabd66da6d615323",
-        "a55444565d75812a15e201094ec457f33ccc8add88694d49740d0009160e361e"
-      ]
-    },
-    {
-      "hash": "15a2e2f2a638920e",
-      "hash_full": "15a2e2f2a638920e1e2ad6f6476f38f9f8e976d902d6da3146d44cf84c7f6598",
-      "kind": "heartbeat",
-      "from": "32501a0c80ba",
-      "to": null,
-      "from_hash": "32501a0c80bae66be0a3a1b99b4841545221798d893e1461c84b6d3de32b4adb",
-      "to_hash": null,
-      "message": "node heartbeat",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 370,
-      "parents": [
-        "0d9755c1850d918030c7a7226a8863d18d4fa64de11e0d36fb6881eff29f0bfc",
-        "ba109a6bba8140eb524b3317ce0f948b673f7eddfd113aa9fabd66da6d615323"
-      ]
-    },
-    {
-      "hash": "f30d5f0e0802a127",
-      "hash_full": "f30d5f0e0802a127977cafc9000373727cdf8163d5cd4f3314e9faff70af6e1c",
-      "kind": "heartbeat",
-      "from": "c64ce8f34ef6",
-      "to": null,
-      "from_hash": "c64ce8f34ef6de4b2f1ce01de179921c3bb2716bf9f6244d6b912473d0c26960",
-      "to_hash": null,
-      "message": "node heartbeat",
-      "created_at": "2026-08-09T12:11:06Z",
-      "height": 371,
-      "parents": [
-        "15a2e2f2a638920e1e2ad6f6476f38f9f8e976d902d6da3146d44cf84c7f6598",
-        "0d9755c1850d918030c7a7226a8863d18d4fa64de11e0d36fb6881eff29f0bfc"
-      ]
-    },
-    {
-      "hash": "f883ae4f74d727a7",
-      "hash_full": "f883ae4f74d727a7e0b6adb6cf7a6ee30461c3986ab9e9630624130afa1e5439",
+      "hash": "bed3dbcc4f709c9d",
+      "hash_full": "bed3dbcc4f709c9d4c3e436362116d4152a88da00c5f11cc5eb4238ee29bf113",
       "kind": "heartbeat",
       "from": "bis3946-pc",
       "to": null,
       "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
       "to_hash": null,
       "message": "SN2 tangle heartbeat",
-      "created_at": "2026-08-09T12:11:33Z",
-      "height": 372,
+      "created_at": "2026-12-01T18:25:49Z",
+      "height": 16728,
       "parents": [
-        "f30d5f0e0802a127977cafc9000373727cdf8163d5cd4f3314e9faff70af6e1c",
-        "15a2e2f2a638920e1e2ad6f6476f38f9f8e976d902d6da3146d44cf84c7f6598"
+        "bf34b8341819b8443180b47405fd4ac5420ec61960c8ecf5a792f8a82158d8af",
+        "25c8798c6604b3907cb2640412de3a9c4547b3582a4592aebee184ca4f788644"
+      ]
+    },
+    {
+      "hash": "8f657d15b119c746",
+      "hash_full": "8f657d15b119c74633f30ce626cf74d4d3e4883be8df6a87253c77acce8ea563",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:30:59Z",
+      "height": 16729,
+      "parents": [
+        "bed3dbcc4f709c9d4c3e436362116d4152a88da00c5f11cc5eb4238ee29bf113",
+        "bf34b8341819b8443180b47405fd4ac5420ec61960c8ecf5a792f8a82158d8af"
+      ]
+    },
+    {
+      "hash": "3055c907936fa3fe",
+      "hash_full": "3055c907936fa3febeda0e65fcd13ef017bd9dc9618285a525f80e2b0b230541",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T18:31:04Z",
+      "height": 16730,
+      "parents": [
+        "8f657d15b119c74633f30ce626cf74d4d3e4883be8df6a87253c77acce8ea563",
+        "bed3dbcc4f709c9d4c3e436362116d4152a88da00c5f11cc5eb4238ee29bf113"
+      ]
+    },
+    {
+      "hash": "2f285ba157cc818b",
+      "hash_full": "2f285ba157cc818bbe1049b0ea65428e33baf00aebff4de9ab1e8f3cd82899d4",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:36:03Z",
+      "height": 16731,
+      "parents": [
+        "3055c907936fa3febeda0e65fcd13ef017bd9dc9618285a525f80e2b0b230541",
+        "8f657d15b119c74633f30ce626cf74d4d3e4883be8df6a87253c77acce8ea563"
+      ]
+    },
+    {
+      "hash": "92543c1e12f34b97",
+      "hash_full": "92543c1e12f34b975793f61e9b0dfe3ffd0705bed22203982a75f47519a0ce4a",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T18:36:20Z",
+      "height": 16732,
+      "parents": [
+        "2f285ba157cc818bbe1049b0ea65428e33baf00aebff4de9ab1e8f3cd82899d4",
+        "3055c907936fa3febeda0e65fcd13ef017bd9dc9618285a525f80e2b0b230541"
+      ]
+    },
+    {
+      "hash": "b35ee9fe32418ca1",
+      "hash_full": "b35ee9fe32418ca1aa3fc205959660da14741e17b0dc85f1246b8c8ca8bbc33c",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:41:10Z",
+      "height": 16733,
+      "parents": [
+        "92543c1e12f34b975793f61e9b0dfe3ffd0705bed22203982a75f47519a0ce4a",
+        "2f285ba157cc818bbe1049b0ea65428e33baf00aebff4de9ab1e8f3cd82899d4"
+      ]
+    },
+    {
+      "hash": "d828f6a32a82dcc6",
+      "hash_full": "d828f6a32a82dcc6413d5a3554353f1f314498ca4c359082b1147bc33e2dff90",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T18:41:36Z",
+      "height": 16734,
+      "parents": [
+        "b35ee9fe32418ca1aa3fc205959660da14741e17b0dc85f1246b8c8ca8bbc33c",
+        "92543c1e12f34b975793f61e9b0dfe3ffd0705bed22203982a75f47519a0ce4a"
+      ]
+    },
+    {
+      "hash": "011ecbf474abd9c0",
+      "hash_full": "011ecbf474abd9c0aba7aab8232be1f538570ba9fdc8e79d104c7561081eaf4d",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:46:16Z",
+      "height": 16735,
+      "parents": [
+        "d828f6a32a82dcc6413d5a3554353f1f314498ca4c359082b1147bc33e2dff90",
+        "b35ee9fe32418ca1aa3fc205959660da14741e17b0dc85f1246b8c8ca8bbc33c"
+      ]
+    },
+    {
+      "hash": "71561f7ce84c946b",
+      "hash_full": "71561f7ce84c946b3e19fd6e2bfa4681b6cb5d1514573d12965563ab669d1a35",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T18:46:51Z",
+      "height": 16736,
+      "parents": [
+        "011ecbf474abd9c0aba7aab8232be1f538570ba9fdc8e79d104c7561081eaf4d",
+        "d828f6a32a82dcc6413d5a3554353f1f314498ca4c359082b1147bc33e2dff90"
+      ]
+    },
+    {
+      "hash": "f99b95ce3a129d19",
+      "hash_full": "f99b95ce3a129d195eedbc075c31533f37a334ec0268e465cebb139e91111430",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:51:17Z",
+      "height": 16737,
+      "parents": [
+        "71561f7ce84c946b3e19fd6e2bfa4681b6cb5d1514573d12965563ab669d1a35",
+        "011ecbf474abd9c0aba7aab8232be1f538570ba9fdc8e79d104c7561081eaf4d"
+      ]
+    },
+    {
+      "hash": "ba5bb04ce3cedc7c",
+      "hash_full": "ba5bb04ce3cedc7c4b6fa87a29ccaf9b5f8b9fe5523d399d60fae94149eedbeb",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T18:51:22Z",
+      "height": 16738,
+      "parents": [
+        "f99b95ce3a129d195eedbc075c31533f37a334ec0268e465cebb139e91111430",
+        "71561f7ce84c946b3e19fd6e2bfa4681b6cb5d1514573d12965563ab669d1a35"
+      ]
+    },
+    {
+      "hash": "4f89ee252831f78a",
+      "hash_full": "4f89ee252831f78a5426feebbc51108c9a2fe6ec4c3c6ae595313e741cf6de63",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T18:56:24Z",
+      "height": 16739,
+      "parents": [
+        "ba5bb04ce3cedc7c4b6fa87a29ccaf9b5f8b9fe5523d399d60fae94149eedbeb",
+        "f99b95ce3a129d195eedbc075c31533f37a334ec0268e465cebb139e91111430"
+      ]
+    },
+    {
+      "hash": "9de134ec4196ffb6",
+      "hash_full": "9de134ec4196ffb6a704cb7876dd35241b57768a4b04b06ce0714e77f537e8b6",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T18:56:37Z",
+      "height": 16740,
+      "parents": [
+        "4f89ee252831f78a5426feebbc51108c9a2fe6ec4c3c6ae595313e741cf6de63",
+        "ba5bb04ce3cedc7c4b6fa87a29ccaf9b5f8b9fe5523d399d60fae94149eedbeb"
+      ]
+    },
+    {
+      "hash": "86fc47aebca9c550",
+      "hash_full": "86fc47aebca9c550a8ecbf74425b8c26e8b4ba27d2e77c769138d9921f9d43af",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T19:01:26Z",
+      "height": 16741,
+      "parents": [
+        "9de134ec4196ffb6a704cb7876dd35241b57768a4b04b06ce0714e77f537e8b6",
+        "4f89ee252831f78a5426feebbc51108c9a2fe6ec4c3c6ae595313e741cf6de63"
+      ]
+    },
+    {
+      "hash": "5fefac7714d783bb",
+      "hash_full": "5fefac7714d783bb26c3d1c317d74797209b74be7529226458b43ce5696a7eaa",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T19:01:53Z",
+      "height": 16742,
+      "parents": [
+        "86fc47aebca9c550a8ecbf74425b8c26e8b4ba27d2e77c769138d9921f9d43af",
+        "9de134ec4196ffb6a704cb7876dd35241b57768a4b04b06ce0714e77f537e8b6"
+      ]
+    },
+    {
+      "hash": "afea14354c748b7d",
+      "hash_full": "afea14354c748b7d88932cd675d34c66d7c56d300ccbddf31e139f8817cce382",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-01T19:06:27Z",
+      "height": 16743,
+      "parents": [
+        "5fefac7714d783bb26c3d1c317d74797209b74be7529226458b43ce5696a7eaa",
+        "86fc47aebca9c550a8ecbf74425b8c26e8b4ba27d2e77c769138d9921f9d43af"
+      ]
+    },
+    {
+      "hash": "b094d6d565f2d8cd",
+      "hash_full": "b094d6d565f2d8cd4e81df37edce2fb88af1e00d15120c6066a4f818853fe828",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-01T19:07:09Z",
+      "height": 16744,
+      "parents": [
+        "afea14354c748b7d88932cd675d34c66d7c56d300ccbddf31e139f8817cce382",
+        "5fefac7714d783bb26c3d1c317d74797209b74be7529226458b43ce5696a7eaa"
+      ]
+    },
+    {
+      "hash": "a72a4b613aa8ccef",
+      "hash_full": "a72a4b613aa8cceff137865dc85ab04250e80bf6c762dae17383e78653a7995e",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:01:05Z",
+      "height": 16745,
+      "parents": [
+        "b094d6d565f2d8cd4e81df37edce2fb88af1e00d15120c6066a4f818853fe828",
+        "afea14354c748b7d88932cd675d34c66d7c56d300ccbddf31e139f8817cce382"
+      ]
+    },
+    {
+      "hash": "fab9136ce256f7de",
+      "hash_full": "fab9136ce256f7dec5909657d3aeef50035d50b7aaa65c3fce80a0717d3c647e",
+      "kind": "neural_initiate",
+      "from": "bis3946-pc",
+      "to": "neural",
+      "from_hash": null,
+      "to_hash": null,
+      "message": "NuN Neural Mesh v2.3 initiate · docs=250 · cards=4000",
+      "created_at": "2026-12-03T08:01:23Z",
+      "height": 16746,
+      "parents": [
+        "a72a4b613aa8cceff137865dc85ab04250e80bf6c762dae17383e78653a7995e",
+        "b094d6d565f2d8cd4e81df37edce2fb88af1e00d15120c6066a4f818853fe828"
+      ]
+    },
+    {
+      "hash": "bdcafacbed6e9d99",
+      "hash_full": "bdcafacbed6e9d99e43f5698c9edc9054e1678f4f9e3b18f926432d374fd33ae",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:01:49Z",
+      "height": 16747,
+      "parents": [
+        "fab9136ce256f7dec5909657d3aeef50035d50b7aaa65c3fce80a0717d3c647e",
+        "a72a4b613aa8cceff137865dc85ab04250e80bf6c762dae17383e78653a7995e"
+      ]
+    },
+    {
+      "hash": "a9f50baf8b5896a4",
+      "hash_full": "a9f50baf8b5896a49cab9c1bf47a778205e71a1fb474ec24428858a11405ea8a",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:06:23Z",
+      "height": 16748,
+      "parents": [
+        "bdcafacbed6e9d99e43f5698c9edc9054e1678f4f9e3b18f926432d374fd33ae",
+        "fab9136ce256f7dec5909657d3aeef50035d50b7aaa65c3fce80a0717d3c647e"
+      ]
+    },
+    {
+      "hash": "15ee9ceb2962eba7",
+      "hash_full": "15ee9ceb2962eba715a159f876d48aab98302c5ce8ffe31e2eb29518f7acce91",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:07:05Z",
+      "height": 16749,
+      "parents": [
+        "a9f50baf8b5896a49cab9c1bf47a778205e71a1fb474ec24428858a11405ea8a",
+        "bdcafacbed6e9d99e43f5698c9edc9054e1678f4f9e3b18f926432d374fd33ae"
+      ]
+    },
+    {
+      "hash": "6d3e2d46f714e23e",
+      "hash_full": "6d3e2d46f714e23efd96ebc075ff81254a78fff0cc0061d2551a12f181ca7f69",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:11:26Z",
+      "height": 16750,
+      "parents": [
+        "15ee9ceb2962eba715a159f876d48aab98302c5ce8ffe31e2eb29518f7acce91",
+        "a9f50baf8b5896a49cab9c1bf47a778205e71a1fb474ec24428858a11405ea8a"
+      ]
+    },
+    {
+      "hash": "0bd082f9d18a4b9c",
+      "hash_full": "0bd082f9d18a4b9c5465f1e5720b9c50a1a5c511a58f336c3adcd247e36e96f8",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:11:36Z",
+      "height": 16751,
+      "parents": [
+        "6d3e2d46f714e23efd96ebc075ff81254a78fff0cc0061d2551a12f181ca7f69",
+        "15ee9ceb2962eba715a159f876d48aab98302c5ce8ffe31e2eb29518f7acce91"
+      ]
+    },
+    {
+      "hash": "73497485fd68598d",
+      "hash_full": "73497485fd68598d277a7ade70c7d3d715d4ea50ecb2496c292b3f445c160b5f",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:16:27Z",
+      "height": 16752,
+      "parents": [
+        "0bd082f9d18a4b9c5465f1e5720b9c50a1a5c511a58f336c3adcd247e36e96f8",
+        "6d3e2d46f714e23efd96ebc075ff81254a78fff0cc0061d2551a12f181ca7f69"
+      ]
+    },
+    {
+      "hash": "620e8f0e9101eee4",
+      "hash_full": "620e8f0e9101eee427ba764358da90eda2a637084108a4c3ebdeb6b28375dfc7",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:16:52Z",
+      "height": 16753,
+      "parents": [
+        "73497485fd68598d277a7ade70c7d3d715d4ea50ecb2496c292b3f445c160b5f",
+        "0bd082f9d18a4b9c5465f1e5720b9c50a1a5c511a58f336c3adcd247e36e96f8"
+      ]
+    },
+    {
+      "hash": "33bfee315427227f",
+      "hash_full": "33bfee315427227f161701485bf180cd992479ebdcceb1ec259d8f686ea29d2a",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:21:29Z",
+      "height": 16754,
+      "parents": [
+        "620e8f0e9101eee427ba764358da90eda2a637084108a4c3ebdeb6b28375dfc7",
+        "73497485fd68598d277a7ade70c7d3d715d4ea50ecb2496c292b3f445c160b5f"
+      ]
+    },
+    {
+      "hash": "222e929e425fe39a",
+      "hash_full": "222e929e425fe39a54efb13d93aded40f2f7130a8ed953f1a88268d8346667de",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:22:07Z",
+      "height": 16755,
+      "parents": [
+        "33bfee315427227f161701485bf180cd992479ebdcceb1ec259d8f686ea29d2a",
+        "620e8f0e9101eee427ba764358da90eda2a637084108a4c3ebdeb6b28375dfc7"
+      ]
+    },
+    {
+      "hash": "5c3f85df5e5b98a5",
+      "hash_full": "5c3f85df5e5b98a5bbdcd8c0e83ce82d7b0f9114c02241123119bce302b01bd6",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:26:30Z",
+      "height": 16756,
+      "parents": [
+        "222e929e425fe39a54efb13d93aded40f2f7130a8ed953f1a88268d8346667de",
+        "33bfee315427227f161701485bf180cd992479ebdcceb1ec259d8f686ea29d2a"
+      ]
+    },
+    {
+      "hash": "7e893508dda20d52",
+      "hash_full": "7e893508dda20d525a366f1a515ac16f0e5a612ac17b42d333047517774c84cc",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:26:38Z",
+      "height": 16757,
+      "parents": [
+        "5c3f85df5e5b98a5bbdcd8c0e83ce82d7b0f9114c02241123119bce302b01bd6",
+        "222e929e425fe39a54efb13d93aded40f2f7130a8ed953f1a88268d8346667de"
+      ]
+    },
+    {
+      "hash": "3a39602cb84a8f01",
+      "hash_full": "3a39602cb84a8f01985c72bd3d853799a0ef34642fd48fe2928f6c1b66dbbfb0",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:31:31Z",
+      "height": 16758,
+      "parents": [
+        "7e893508dda20d525a366f1a515ac16f0e5a612ac17b42d333047517774c84cc",
+        "5c3f85df5e5b98a5bbdcd8c0e83ce82d7b0f9114c02241123119bce302b01bd6"
+      ]
+    },
+    {
+      "hash": "5189d9c50e3f3066",
+      "hash_full": "5189d9c50e3f30664a1e1a833fe35b7c1d21324d44f7ada12dcb9a95c7170503",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:31:54Z",
+      "height": 16759,
+      "parents": [
+        "3a39602cb84a8f01985c72bd3d853799a0ef34642fd48fe2928f6c1b66dbbfb0",
+        "7e893508dda20d525a366f1a515ac16f0e5a612ac17b42d333047517774c84cc"
+      ]
+    },
+    {
+      "hash": "0517369351b82ddb",
+      "hash_full": "0517369351b82ddbd9889f1c475bb50e377f2c2f95cbb14e0d1d8834e5016ad5",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:36:32Z",
+      "height": 16760,
+      "parents": [
+        "5189d9c50e3f30664a1e1a833fe35b7c1d21324d44f7ada12dcb9a95c7170503",
+        "3a39602cb84a8f01985c72bd3d853799a0ef34642fd48fe2928f6c1b66dbbfb0"
+      ]
+    },
+    {
+      "hash": "7ea7837693d62703",
+      "hash_full": "7ea7837693d6270340725b1456d2af4807f1f25a6e9789318cfdc83affab0086",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:37:09Z",
+      "height": 16761,
+      "parents": [
+        "0517369351b82ddbd9889f1c475bb50e377f2c2f95cbb14e0d1d8834e5016ad5",
+        "5189d9c50e3f30664a1e1a833fe35b7c1d21324d44f7ada12dcb9a95c7170503"
+      ]
+    },
+    {
+      "hash": "cdedad991aa7dd0a",
+      "hash_full": "cdedad991aa7dd0a5a6b72a9e13a06253192e7658a3f1abac41ada834d0a4e78",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:41:33Z",
+      "height": 16762,
+      "parents": [
+        "7ea7837693d6270340725b1456d2af4807f1f25a6e9789318cfdc83affab0086",
+        "0517369351b82ddbd9889f1c475bb50e377f2c2f95cbb14e0d1d8834e5016ad5"
+      ]
+    },
+    {
+      "hash": "3b8d54a066a5fe99",
+      "hash_full": "3b8d54a066a5fe99521a26aba96ad2dd924e029b13e3a92d9a9480fd83f22ae7",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:41:40Z",
+      "height": 16763,
+      "parents": [
+        "cdedad991aa7dd0a5a6b72a9e13a06253192e7658a3f1abac41ada834d0a4e78",
+        "7ea7837693d6270340725b1456d2af4807f1f25a6e9789318cfdc83affab0086"
+      ]
+    },
+    {
+      "hash": "02dacc724b98fecf",
+      "hash_full": "02dacc724b98fecfb5b54a828089a65381f98c89fee0432026aaa5a05dbc3045",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:50:07Z",
+      "height": 16764,
+      "parents": [
+        "3b8d54a066a5fe99521a26aba96ad2dd924e029b13e3a92d9a9480fd83f22ae7",
+        "cdedad991aa7dd0a5a6b72a9e13a06253192e7658a3f1abac41ada834d0a4e78"
+      ]
+    },
+    {
+      "hash": "48cc3cc57b133daa",
+      "hash_full": "48cc3cc57b133daae941adb59fdc9dc856ab3da85b43a9ece149842f6ac3ae26",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:50:21Z",
+      "height": 16765,
+      "parents": [
+        "02dacc724b98fecfb5b54a828089a65381f98c89fee0432026aaa5a05dbc3045",
+        "3b8d54a066a5fe99521a26aba96ad2dd924e029b13e3a92d9a9480fd83f22ae7"
+      ]
+    },
+    {
+      "hash": "1de4fc69b7a4883f",
+      "hash_full": "1de4fc69b7a4883ff874d34b7bbd77466ca3e694813529469d4450a69cab202d",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T08:55:08Z",
+      "height": 16766,
+      "parents": [
+        "48cc3cc57b133daae941adb59fdc9dc856ab3da85b43a9ece149842f6ac3ae26",
+        "02dacc724b98fecfb5b54a828089a65381f98c89fee0432026aaa5a05dbc3045"
+      ]
+    },
+    {
+      "hash": "f283b8b050b64f7b",
+      "hash_full": "f283b8b050b64f7bfc9cbe99a46c2dbb8fac7542dafe1669f50aca724b8033ed",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T08:55:37Z",
+      "height": 16767,
+      "parents": [
+        "1de4fc69b7a4883ff874d34b7bbd77466ca3e694813529469d4450a69cab202d",
+        "48cc3cc57b133daae941adb59fdc9dc856ab3da85b43a9ece149842f6ac3ae26"
+      ]
+    },
+    {
+      "hash": "5407b40e553fbfe4",
+      "hash_full": "5407b40e553fbfe40a261d00e7639452462ed00da33956ca229ce0162d70cc5a",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:00:10Z",
+      "height": 16768,
+      "parents": [
+        "f283b8b050b64f7bfc9cbe99a46c2dbb8fac7542dafe1669f50aca724b8033ed",
+        "1de4fc69b7a4883ff874d34b7bbd77466ca3e694813529469d4450a69cab202d"
+      ]
+    },
+    {
+      "hash": "1eea918838dd9cd6",
+      "hash_full": "1eea918838dd9cd6cd5e62f49f5b621924ed1f4fd2e54948b36d0e99c82a94c9",
+      "kind": "neural_initiate",
+      "from": "bis3946-pc",
+      "to": "neural",
+      "from_hash": null,
+      "to_hash": null,
+      "message": "NuN Neural Mesh v2.3 initiate · docs=220 · cards=4000",
+      "created_at": "2026-12-03T09:00:37Z",
+      "height": 16769,
+      "parents": [
+        "5407b40e553fbfe40a261d00e7639452462ed00da33956ca229ce0162d70cc5a",
+        "f283b8b050b64f7bfc9cbe99a46c2dbb8fac7542dafe1669f50aca724b8033ed"
+      ]
+    },
+    {
+      "hash": "5a28c78be3f35979",
+      "hash_full": "5a28c78be3f35979528a1f5a53fb9d2e9e69b582feb58e65272e6e700a7ae467",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:00:53Z",
+      "height": 16770,
+      "parents": [
+        "1eea918838dd9cd6cd5e62f49f5b621924ed1f4fd2e54948b36d0e99c82a94c9",
+        "5407b40e553fbfe40a261d00e7639452462ed00da33956ca229ce0162d70cc5a"
+      ]
+    },
+    {
+      "hash": "a409c33dad2fc248",
+      "hash_full": "a409c33dad2fc248054971804a5d76b0860efe6363c18f0547a20becbe298ced",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:05:11Z",
+      "height": 16771,
+      "parents": [
+        "5a28c78be3f35979528a1f5a53fb9d2e9e69b582feb58e65272e6e700a7ae467",
+        "1eea918838dd9cd6cd5e62f49f5b621924ed1f4fd2e54948b36d0e99c82a94c9"
+      ]
+    },
+    {
+      "hash": "e548b1598813d154",
+      "hash_full": "e548b1598813d15458bcf6d9ce1d452a364f3f88495415b729e72df01b3a3dd8",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:05:24Z",
+      "height": 16772,
+      "parents": [
+        "a409c33dad2fc248054971804a5d76b0860efe6363c18f0547a20becbe298ced",
+        "5a28c78be3f35979528a1f5a53fb9d2e9e69b582feb58e65272e6e700a7ae467"
+      ]
+    },
+    {
+      "hash": "5b1a8da3b62ac3f3",
+      "hash_full": "5b1a8da3b62ac3f3ff8e7a12c32534cc4f4898b7d0d86011881cdd03d902780e",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:10:12Z",
+      "height": 16773,
+      "parents": [
+        "e548b1598813d15458bcf6d9ce1d452a364f3f88495415b729e72df01b3a3dd8",
+        "a409c33dad2fc248054971804a5d76b0860efe6363c18f0547a20becbe298ced"
+      ]
+    },
+    {
+      "hash": "729b6e8cc90716b5",
+      "hash_full": "729b6e8cc90716b58496d8ac862fa6246503e333c7b21875434178e3d5bb2f51",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:10:40Z",
+      "height": 16774,
+      "parents": [
+        "5b1a8da3b62ac3f3ff8e7a12c32534cc4f4898b7d0d86011881cdd03d902780e",
+        "e548b1598813d15458bcf6d9ce1d452a364f3f88495415b729e72df01b3a3dd8"
+      ]
+    },
+    {
+      "hash": "1d4cc24fb58c702c",
+      "hash_full": "1d4cc24fb58c702cf3ad54a9c01ec07ae7eb83f566aba02b9cd6403c26007865",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:15:13Z",
+      "height": 16775,
+      "parents": [
+        "729b6e8cc90716b58496d8ac862fa6246503e333c7b21875434178e3d5bb2f51",
+        "5b1a8da3b62ac3f3ff8e7a12c32534cc4f4898b7d0d86011881cdd03d902780e"
+      ]
+    },
+    {
+      "hash": "05f2e39396dea271",
+      "hash_full": "05f2e39396dea2718c8b1732f2f1b8a012cf050317565fb7f5f459bb2045ee55",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:15:55Z",
+      "height": 16776,
+      "parents": [
+        "1d4cc24fb58c702cf3ad54a9c01ec07ae7eb83f566aba02b9cd6403c26007865",
+        "729b6e8cc90716b58496d8ac862fa6246503e333c7b21875434178e3d5bb2f51"
+      ]
+    },
+    {
+      "hash": "4e03ce8abcdf8509",
+      "hash_full": "4e03ce8abcdf8509fce8025303b484540a3b2ad3d61f74c2e370615ee810d5d4",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:20:14Z",
+      "height": 16777,
+      "parents": [
+        "05f2e39396dea2718c8b1732f2f1b8a012cf050317565fb7f5f459bb2045ee55",
+        "1d4cc24fb58c702cf3ad54a9c01ec07ae7eb83f566aba02b9cd6403c26007865"
+      ]
+    },
+    {
+      "hash": "6ac1cba64f319345",
+      "hash_full": "6ac1cba64f3193459a2abb4e086961025c804f28acc252e9d14a4223e6578811",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:20:26Z",
+      "height": 16778,
+      "parents": [
+        "4e03ce8abcdf8509fce8025303b484540a3b2ad3d61f74c2e370615ee810d5d4",
+        "05f2e39396dea2718c8b1732f2f1b8a012cf050317565fb7f5f459bb2045ee55"
+      ]
+    },
+    {
+      "hash": "1fea875ab1ec04ed",
+      "hash_full": "1fea875ab1ec04ed5b3ad462e73cef25de61b52d8fc8ea86f111e3b902ee3ea4",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:25:16Z",
+      "height": 16779,
+      "parents": [
+        "6ac1cba64f3193459a2abb4e086961025c804f28acc252e9d14a4223e6578811",
+        "4e03ce8abcdf8509fce8025303b484540a3b2ad3d61f74c2e370615ee810d5d4"
+      ]
+    },
+    {
+      "hash": "38109b8df77b4ca0",
+      "hash_full": "38109b8df77b4ca06ed660ea98a9de595141060c1ed23b43b336fce9c2c6e6d8",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:25:42Z",
+      "height": 16780,
+      "parents": [
+        "1fea875ab1ec04ed5b3ad462e73cef25de61b52d8fc8ea86f111e3b902ee3ea4",
+        "6ac1cba64f3193459a2abb4e086961025c804f28acc252e9d14a4223e6578811"
+      ]
+    },
+    {
+      "hash": "d8f3abee46cc58c4",
+      "hash_full": "d8f3abee46cc58c4ee5eb64b7324a8776ae445f32bbbc2a533cc16e0d6870a0b",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:30:17Z",
+      "height": 16781,
+      "parents": [
+        "38109b8df77b4ca06ed660ea98a9de595141060c1ed23b43b336fce9c2c6e6d8",
+        "1fea875ab1ec04ed5b3ad462e73cef25de61b52d8fc8ea86f111e3b902ee3ea4"
+      ]
+    },
+    {
+      "hash": "0d82e0eb1f79ef6c",
+      "hash_full": "0d82e0eb1f79ef6c339fcdabfde18ab7a212c065b61d22b04378b45174f7a6a1",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:30:58Z",
+      "height": 16782,
+      "parents": [
+        "d8f3abee46cc58c4ee5eb64b7324a8776ae445f32bbbc2a533cc16e0d6870a0b",
+        "38109b8df77b4ca06ed660ea98a9de595141060c1ed23b43b336fce9c2c6e6d8"
+      ]
+    },
+    {
+      "hash": "6692b6d7589b0205",
+      "hash_full": "6692b6d7589b020525f3efcad991289187d68aab6ae7e832a9f85129b2aa3370",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:35:18Z",
+      "height": 16783,
+      "parents": [
+        "0d82e0eb1f79ef6c339fcdabfde18ab7a212c065b61d22b04378b45174f7a6a1",
+        "d8f3abee46cc58c4ee5eb64b7324a8776ae445f32bbbc2a533cc16e0d6870a0b"
+      ]
+    },
+    {
+      "hash": "32f5d19ea3b7977e",
+      "hash_full": "32f5d19ea3b7977ec81e285a13854a3c0917e65a10a5129eccaf1cfb7bac95e4",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:35:29Z",
+      "height": 16784,
+      "parents": [
+        "6692b6d7589b020525f3efcad991289187d68aab6ae7e832a9f85129b2aa3370",
+        "0d82e0eb1f79ef6c339fcdabfde18ab7a212c065b61d22b04378b45174f7a6a1"
+      ]
+    },
+    {
+      "hash": "a5d9d42c262f0c59",
+      "hash_full": "a5d9d42c262f0c598ce93ad6e7dcf40eec88e60ca75463d5b17bf3e7b67623b5",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:40:19Z",
+      "height": 16785,
+      "parents": [
+        "32f5d19ea3b7977ec81e285a13854a3c0917e65a10a5129eccaf1cfb7bac95e4",
+        "6692b6d7589b020525f3efcad991289187d68aab6ae7e832a9f85129b2aa3370"
+      ]
+    },
+    {
+      "hash": "38f93f778e0ef6a5",
+      "hash_full": "38f93f778e0ef6a5bc740fe154c663155530b41d877edd7ae04ee143475943e1",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:40:45Z",
+      "height": 16786,
+      "parents": [
+        "a5d9d42c262f0c598ce93ad6e7dcf40eec88e60ca75463d5b17bf3e7b67623b5",
+        "32f5d19ea3b7977ec81e285a13854a3c0917e65a10a5129eccaf1cfb7bac95e4"
+      ]
+    },
+    {
+      "hash": "468b1b6e009b4597",
+      "hash_full": "468b1b6e009b45971e56d637bd2f3e1fb5ff467f3979098a8a232276730df702",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:45:20Z",
+      "height": 16787,
+      "parents": [
+        "38f93f778e0ef6a5bc740fe154c663155530b41d877edd7ae04ee143475943e1",
+        "a5d9d42c262f0c598ce93ad6e7dcf40eec88e60ca75463d5b17bf3e7b67623b5"
+      ]
+    },
+    {
+      "hash": "f4d80e08afab0abf",
+      "hash_full": "f4d80e08afab0abf8a0e70f4af3112ee511d75fc6c13a810b8f950c23a3434dd",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:46:01Z",
+      "height": 16788,
+      "parents": [
+        "468b1b6e009b45971e56d637bd2f3e1fb5ff467f3979098a8a232276730df702",
+        "38f93f778e0ef6a5bc740fe154c663155530b41d877edd7ae04ee143475943e1"
+      ]
+    },
+    {
+      "hash": "bc1a1ff41e3beb88",
+      "hash_full": "bc1a1ff41e3beb88f053e4a36fba52960c596fef13f99407bbef152f7ac9e073",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:50:21Z",
+      "height": 16789,
+      "parents": [
+        "f4d80e08afab0abf8a0e70f4af3112ee511d75fc6c13a810b8f950c23a3434dd",
+        "468b1b6e009b45971e56d637bd2f3e1fb5ff467f3979098a8a232276730df702"
+      ]
+    },
+    {
+      "hash": "bdf889030d88e416",
+      "hash_full": "bdf889030d88e416b1125eecc8c1bf5b9dda449f4c86d6746aa9623cadf2ec21",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:50:31Z",
+      "height": 16790,
+      "parents": [
+        "bc1a1ff41e3beb88f053e4a36fba52960c596fef13f99407bbef152f7ac9e073",
+        "f4d80e08afab0abf8a0e70f4af3112ee511d75fc6c13a810b8f950c23a3434dd"
+      ]
+    },
+    {
+      "hash": "db9b2daaf11e9238",
+      "hash_full": "db9b2daaf11e9238b2fc81e68380c56ad52c85930d4a3c30346a729dc0ebd4d4",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T09:55:23Z",
+      "height": 16791,
+      "parents": [
+        "bdf889030d88e416b1125eecc8c1bf5b9dda449f4c86d6746aa9623cadf2ec21",
+        "bc1a1ff41e3beb88f053e4a36fba52960c596fef13f99407bbef152f7ac9e073"
+      ]
+    },
+    {
+      "hash": "199ed4f0b9c4c80c",
+      "hash_full": "199ed4f0b9c4c80c4a9e4e3375809851052e2d69681efec51e4c42f30c61c998",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T09:55:47Z",
+      "height": 16792,
+      "parents": [
+        "db9b2daaf11e9238b2fc81e68380c56ad52c85930d4a3c30346a729dc0ebd4d4",
+        "bdf889030d88e416b1125eecc8c1bf5b9dda449f4c86d6746aa9623cadf2ec21"
+      ]
+    },
+    {
+      "hash": "ad75d291cda96dc2",
+      "hash_full": "ad75d291cda96dc2c60672f3a36e643c79d632fe2ee10bdd4b5a198dbfb62c50",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:00:24Z",
+      "height": 16793,
+      "parents": [
+        "199ed4f0b9c4c80c4a9e4e3375809851052e2d69681efec51e4c42f30c61c998",
+        "db9b2daaf11e9238b2fc81e68380c56ad52c85930d4a3c30346a729dc0ebd4d4"
+      ]
+    },
+    {
+      "hash": "f5c0c1494c3be24b",
+      "hash_full": "f5c0c1494c3be24b01829bf12efc88a20a721807bd16a9a3e24ea6183c20707d",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T10:01:03Z",
+      "height": 16794,
+      "parents": [
+        "ad75d291cda96dc2c60672f3a36e643c79d632fe2ee10bdd4b5a198dbfb62c50",
+        "199ed4f0b9c4c80c4a9e4e3375809851052e2d69681efec51e4c42f30c61c998"
+      ]
+    },
+    {
+      "hash": "f01c155e273cd3fb",
+      "hash_full": "f01c155e273cd3fb2429ca1ef18c782769353526f402374ab1ead1e300182c30",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:05:25Z",
+      "height": 16795,
+      "parents": [
+        "f5c0c1494c3be24b01829bf12efc88a20a721807bd16a9a3e24ea6183c20707d",
+        "ad75d291cda96dc2c60672f3a36e643c79d632fe2ee10bdd4b5a198dbfb62c50"
+      ]
+    },
+    {
+      "hash": "462a235be1584673",
+      "hash_full": "462a235be15846739fecfa55f63991d864b93d1a8cec1bdca2807114794b7fa4",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T10:05:34Z",
+      "height": 16796,
+      "parents": [
+        "f01c155e273cd3fb2429ca1ef18c782769353526f402374ab1ead1e300182c30",
+        "f5c0c1494c3be24b01829bf12efc88a20a721807bd16a9a3e24ea6183c20707d"
+      ]
+    },
+    {
+      "hash": "cb3337e7f9b753d5",
+      "hash_full": "cb3337e7f9b753d58b126e25446b8fe685a7f6e760ec3f7b951505e637029fe7",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:10:26Z",
+      "height": 16797,
+      "parents": [
+        "462a235be15846739fecfa55f63991d864b93d1a8cec1bdca2807114794b7fa4",
+        "f01c155e273cd3fb2429ca1ef18c782769353526f402374ab1ead1e300182c30"
+      ]
+    },
+    {
+      "hash": "3c4ea94712823453",
+      "hash_full": "3c4ea9471282345314f9639ef86b0a2f322ac7dcc877adb3443abce6d6ad91f0",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T10:10:50Z",
+      "height": 16798,
+      "parents": [
+        "cb3337e7f9b753d58b126e25446b8fe685a7f6e760ec3f7b951505e637029fe7",
+        "462a235be15846739fecfa55f63991d864b93d1a8cec1bdca2807114794b7fa4"
+      ]
+    },
+    {
+      "hash": "d1d907159ddbfc1c",
+      "hash_full": "d1d907159ddbfc1c1a49b6d77d54d9506bd43f12fbca4e15c48ca486880bbba2",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:15:27Z",
+      "height": 16799,
+      "parents": [
+        "3c4ea9471282345314f9639ef86b0a2f322ac7dcc877adb3443abce6d6ad91f0",
+        "cb3337e7f9b753d58b126e25446b8fe685a7f6e760ec3f7b951505e637029fe7"
+      ]
+    },
+    {
+      "hash": "34da8f4354920e23",
+      "hash_full": "34da8f4354920e23e2bece19ecfe0d936dfd1dc35874d772da23d5cdaf4ccc8c",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T10:16:06Z",
+      "height": 16800,
+      "parents": [
+        "d1d907159ddbfc1c1a49b6d77d54d9506bd43f12fbca4e15c48ca486880bbba2",
+        "3c4ea9471282345314f9639ef86b0a2f322ac7dcc877adb3443abce6d6ad91f0"
+      ]
+    },
+    {
+      "hash": "8ee1b17a269e9efe",
+      "hash_full": "8ee1b17a269e9efeaecc006c09807e513c497deb3e553f2c433d87cab73c9f39",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:20:28Z",
+      "height": 16801,
+      "parents": [
+        "34da8f4354920e23e2bece19ecfe0d936dfd1dc35874d772da23d5cdaf4ccc8c",
+        "d1d907159ddbfc1c1a49b6d77d54d9506bd43f12fbca4e15c48ca486880bbba2"
+      ]
+    },
+    {
+      "hash": "9ab6bb00772a8e16",
+      "hash_full": "9ab6bb00772a8e1627b2423d0f8c2909792b76f2616cb77efaeb607a89d9aab8",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T10:20:36Z",
+      "height": 16802,
+      "parents": [
+        "8ee1b17a269e9efeaecc006c09807e513c497deb3e553f2c433d87cab73c9f39",
+        "34da8f4354920e23e2bece19ecfe0d936dfd1dc35874d772da23d5cdaf4ccc8c"
+      ]
+    },
+    {
+      "hash": "16ae9c85ac072c2c",
+      "hash_full": "16ae9c85ac072c2c78bedf82566bee280a92f43bbce2a1a19226afeadbddb908",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:28:35Z",
+      "height": 16803,
+      "parents": [
+        "9ab6bb00772a8e1627b2423d0f8c2909792b76f2616cb77efaeb607a89d9aab8",
+        "8ee1b17a269e9efeaecc006c09807e513c497deb3e553f2c433d87cab73c9f39"
+      ]
+    },
+    {
+      "hash": "b570e5e903f0a19d",
+      "hash_full": "b570e5e903f0a19d7301f9f91b8f8b8bf0d9b28d33a6e6124c421fea82e026e2",
+      "kind": "heartbeat",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": "963f99bb3164e342f7ccb76a0667849df918875611880c5a62fd316caac85c68",
+      "to_hash": null,
+      "message": "SN2 tangle heartbeat",
+      "created_at": "2026-12-03T10:28:49Z",
+      "height": 16804,
+      "parents": [
+        "16ae9c85ac072c2c78bedf82566bee280a92f43bbce2a1a19226afeadbddb908",
+        "9ab6bb00772a8e1627b2423d0f8c2909792b76f2616cb77efaeb607a89d9aab8"
+      ]
+    },
+    {
+      "hash": "e1a63c7a462c5246",
+      "hash_full": "e1a63c7a462c5246a9005fb3c50d317ff141cc20985a0079736c7fa412afb8a1",
+      "kind": "health",
+      "from": "bis3946-pc",
+      "to": null,
+      "from_hash": null,
+      "to_hash": null,
+      "message": "Omni-Mesh Tangle pulse from SN2",
+      "created_at": "2026-12-03T10:33:36Z",
+      "height": 16805,
+      "parents": [
+        "b570e5e903f0a19d7301f9f91b8f8b8bf0d9b28d33a6e6124c421fea82e026e2",
+        "16ae9c85ac072c2c78bedf82566bee280a92f43bbce2a1a19226afeadbddb908"
       ]
     }
   ],
-  "node_edges": [
-    {
-      "source_hash": "255512a327c88b04d688aa1b40b9b30788b114916f5644142b0a5c7ffbe6cb59",
-      "target_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "kind": "health",
-      "tip_hash": "9045ac0558636b52450203b140c5c9f6187bb9ee176b80bc398d136e2019b901"
-    },
-    {
-      "source_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "target_hash": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
-      "kind": "work_assign",
-      "tip_hash": "def43470b04b62ee914f8cdc71d1c16e20117a56d8aad6c50d0cc69f283e1189"
-    },
-    {
-      "source_hash": "ebeb8e5f8f70dc663e1fb22f23a988eeb184731b01c27c2b661ca614a44885ce",
-      "target_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "kind": "work_ack",
-      "tip_hash": "8cbd82e9d0b11717ff8dc3bc1fc7a5767f165aa1ff67f760f48c2b9c0fd91a23"
-    },
-    {
-      "source_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "target_hash": "d67c04f6963da919970996ff145dc34e3ecaa045df6170acc7c0a13451ebc7e6",
-      "kind": "work_assign",
-      "tip_hash": "57036ed4f4ba0f9693e41a8a3038f177e2794e517a98fc811f1fc6917a742855"
-    },
-    {
-      "source_hash": "d67c04f6963da919970996ff145dc34e3ecaa045df6170acc7c0a13451ebc7e6",
-      "target_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "kind": "work_ack",
-      "tip_hash": "1042070c0d09b121072362e29193b38de8ed38013a9d26d8fcb555046a46089e"
-    },
-    {
-      "source_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "target_hash": "32501a0c80bae66be0a3a1b99b4841545221798d893e1461c84b6d3de32b4adb",
-      "kind": "work_assign",
-      "tip_hash": "f71a0d601ea5f1a3349d3252faf17ca2138f3ce8e984cd6857153677a0ac1866"
-    },
-    {
-      "source_hash": "32501a0c80bae66be0a3a1b99b4841545221798d893e1461c84b6d3de32b4adb",
-      "target_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "kind": "work_ack",
-      "tip_hash": "dfc76389239448aa5b4b090f26b77052434adcd08f09a939fba94afdd3082982"
-    },
-    {
-      "source_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "target_hash": "c64ce8f34ef6de4b2f1ce01de179921c3bb2716bf9f6244d6b912473d0c26960",
-      "kind": "work_assign",
-      "tip_hash": "2a0a81c0ebf516df86544dcef625359a511da8654fc708057c6e90592060fc4f"
-    },
-    {
-      "source_hash": "c64ce8f34ef6de4b2f1ce01de179921c3bb2716bf9f6244d6b912473d0c26960",
-      "target_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "kind": "work_ack",
-      "tip_hash": "894b05bb64c73c8c5974f94cf64d4e1ec1d84ef4c6f654a461a8bcb113f3f5c7"
-    },
-    {
-      "source_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "target_hash": "089c23a5b8fa2c987c6b998d6d8552ae7c913a51b8b0bbeef279de6edd81e1eb",
-      "kind": "work_assign",
-      "tip_hash": "c6336d8dffbed1e4fa7ad3efe4291f23424ec8f779baeba8f0c7274c22099ab2"
-    },
-    {
-      "source_hash": "089c23a5b8fa2c987c6b998d6d8552ae7c913a51b8b0bbeef279de6edd81e1eb",
-      "target_hash": "2b2dc36f6f4d2a9abcd70307f99982649b4d5dfe17ba9254d43b21ee68b6fdb1",
-      "kind": "work_ack",
-      "tip_hash": "a55444565d75812a15e201094ec457f33ccc8add88694d49740d0009160e361e"
-    }
-  ],
+  "node_edges": [],
   "note": "Tips and edges use full node_hash when known. Public-safe messages only."
 }

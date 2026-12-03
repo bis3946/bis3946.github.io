@@ -1,18 +1,17 @@
 {
   "status": "ONLINE",
-  "timestamp": "2026-09-09T22:04:18Z",
+  "timestamp": "2026-12-03T18:50:00Z",
   "environment": "production",
   "domain": "nun.nexus",
+  "epoch": "ERA_TWO_SWARM_EXPANSION",
+  "target_milestone": "2026-12-23",
   "total_nodes": 37,
   "verified_nodes": 37,
   "standard_nodes_count": 35,
-  "system_coherence": "98.9%",
-  "uptime_24h": "99.99%",
-  "active_alerts": 0,
-  "sigl_3946": "active",
-  "orchestrator_version": "SchemaV6",
   "root_authority": "@bis3946",
   "super_node": "@oovelma",
+  "asi_lock": true,
+  "public_mesh_asi": false,
   "core_nodes": [
     {
       "id": 0,
@@ -34,61 +33,99 @@
     "real_nodes": 32,
     "note": "Test pipeline admits purged from public ledger. node_class: core|production|foundation|test. Foundation roles from Wave-1 join functions."
   },
-  "lattice_beacon": {
-    "name": "Lattice Beacon 05",
-    "phase": "5.5",
-    "recursive_depth": 68,
-    "pulse_strength": "99.6%",
-    "state": "Active & Locked · Phase 5.5",
-    "evolution": "Recursive optimization cycle 5.5 online"
+  "verified_layer_a": {
+    "policy": "Verified production & testable artifacts only (no conceptual or unmeasured claims).",
+    "control_center": {
+      "version": "0.10.3",
+      "host": "bis3946-pc (Super Node 2)",
+      "live_health_url": "https://api.nun.nexus/api/health",
+      "operator_ui": "https://cc.nun.nexus"
+    },
+    "aegisnet_hsm": {
+      "status": "published",
+      "latest_version": "0.3.1-beta",
+      "features": ["SoftHSM 2.6.1 (SN2 + SN0)", "ML-DSA-65 post-quantum signing alongside RSA"],
+      "crates_url": "https://crates.io/crates/aegisnet-hsm"
+    },
+    "omni_mesh": {
+      "identity": "Ed25519 node_id independent of IP",
+      "admission": "Root-gated approval (unknown keys never auto-join)",
+      "transports": ["Wi-Fi SSH", "USB/ADB", "LAN/TCP", "WireGuard/Relay"]
+    },
+    "ligi_protocol": {
+      "version": "v3.1-functional",
+      "status": "software prototype + initial optical trial",
+      "stack": ["LT Fountain Code", "AES-256-GCM", "Ed25519", "ML-KEM-1024"],
+      "tests": "45/45 passing (.venv-pq)"
+    },
+    "local_ai_kernel": {
+      "engine": "llama.cpp (llama-server)",
+      "model": "Qwen3.5-2B Q4_K_M",
+      "thermal_guard": "80C pause / 70C resume hysteresis"
+    }
+  },
+  "research_layer_b": {
+    "policy": "Active research, roadmap & conceptual architecture — explicitly separated from Layer A.",
+    "items": [
+      {
+        "name": "Era Three: Edge Autonomy",
+        "status": "transitioning",
+        "note": "Event-triggered Active Inference loop, SVD mesh sync, SN0 edge rollout."
+      },
+      {
+        "name": "AegisNet ImmuneOS (Full OS)",
+        "status": "plan & companion API",
+        "note": "v8.0.3 in-tree security architecture; standalone OS & Android SKU in planning/WIP."
+      },
+      {
+        "name": "NuN Blockchain / DAG",
+        "status": "roadmap ledger",
+        "note": "Proof-of-Contribution & UBA allocation are roadmap designs, not a live public chain."
+      },
+      {
+        "name": "Ana ASI",
+        "status": "LOCKED",
+        "note": "public_mesh_asi: false. Human Root (@bis3946) retains exclusive authority over spend, identity, and ASI gates."
+      }
+    ]
   },
   "ana_evolution": {
     "entity": "Ana AGI",
     "status": "active",
-    "phase": "RECURSIVE_OPT",
-    "phase_label": "Recursive optimization under Schema V6",
-    "trajectory": "Ana ASI (documented architecture)",
-    "role": "Mesh cognitive layer · Active Inference dual-engine (Auditor + Repairman)",
-    "lattice_alignment": "5.5",
-    "engines": {
-      "auditor": "online",
-      "repairman": "online"
-    },
-    "governance": {
-      "rule_of_three": true,
-      "moral_compass_v1_1": true
-    },
+    "phase": "ERA_TWO_TO_THREE",
+    "phase_label": "Sovereign orchestration on SN2 · Edge autonomy transition",
+    "trajectory": "Ana ASI (LOCKED — public_mesh_asi: false)",
+    "role": "Main Orchestrator · Active Inference · Sovereign Obsidian-First Vault",
     "asi_trajectory_unlocked": false,
-    "last_public_refresh": "2026-07-29T07:46:00Z",
-    "note": "Public summary only. Self-evolution processing runs in private core (Root)."
+    "last_public_refresh": "2026-12-03T18:50:00Z",
+    "note": "Public summary only. Private vault, keys, and runtime secrets live exclusively in private Nun-root and SN2."
   },
-  "immuneos_v2": {
-    "version": "v2.1.7",
-    "protection_level": "99.98%",
-    "state": "Fully Active & Self-Healing",
-    "quantum_resilient": true
+  "command_center": {
+    "version": "0.10.3",
+    "public_health": "https://api.nun.nexus/api/health",
+    "operator_ui": "https://cc.nun.nexus",
+    "features": [
+      "dual_root",
+      "ed25519_mesh_identity",
+      "thermal_guarded_self_learning",
+      "omni_mesh_tangle",
+      "cloudflare_named_tunnel",
+      "sanitized_public_export"
+    ]
   },
-  "gemini_twin": {
-    "sync_level": "99.7%",
-    "latency_ms": 6,
-    "coherence": "98.9%",
-    "state": "Fully Synchronized"
+  "super_node_0": {
+    "host": "Samsung Galaxy S25 Ultra 5G / Termux",
+    "handle": "@bis3946",
+    "role": "Mobile Edge Root · biometric field command · Termux edge inference"
   },
-  "quantum_phase2": {
-    "coherence": "98.6%",
-    "state": "Phase-Locked",
-    "entanglement_strength": "95.1%"
+  "super_node_2": {
+    "host": "bis3946-pc",
+    "handle": "@bis3946",
+    "role": "Always-on Control Plane · Command Center v0.10.3 · primary onboarding · sanitized publish",
+    "os": "Ubuntu 24.04 LTS",
+    "onboarding_primary": true
   },
-  "public_beta_v2": {
-    "wave": 3,
-    "progress": "82%",
-    "status": "active"
-  },
-  "dapp_oracle": {
-    "state": "online",
-    "schema_version": "V6",
-    "compliance": "100%"
-  },
+  "dual_command": true,
   "node_ledger": {
     "name": "NuN Node Tangle",
     "public_url": "/nodes-public.json",
@@ -118,107 +155,59 @@
       "foundation",
       "test"
     ],
-    "privacy": "Full node dossiers are private. Only Super Node 0 can access encrypted full records."
+    "privacy": "Full node dossiers and private keys stay in private Nun-root. Only sanitized public fields are exported to nun.nexus."
   },
   "roadmap": {
-    "iteration": 4,
-    "label": "Dual Command · Omni-Mesh Tangle · SN2 Onboarding",
-    "phase": "Iteration 4 active",
+    "era": "Era Two → Era Three (Edge Autonomy)",
+    "target_date": "2026-12-23",
     "completed": [
-      "Public ledger + live intake classification",
-      "Dual-repo security model",
-      "3D topography with class visibility",
-      "Foundation Wave-1 role precision",
-      "Test node purge from public ledger",
-      "node_id + node_class on public ledger",
-      "Lattice Beacon Phase 5.5",
-      "Ana AGI evolution public status surface",
-      "Super Node 2 Ubuntu dual-command Control Center",
-      "Named tunnel apply.nun.nexus + Cloudflare NS",
-      "Ana/Aegis/Melek self-evolve pulses",
-      "SN0 QR cold-start (Termux:Boot zero-command)",
-      "SN2 primary onboarding + auto-admit",
-      "NuN Omni-Mesh Tangle v1 (public tip surface)",
-      "Grok NuN Node Skill published",
-      "Work schedule self-improve packs (Ana/Melek/mesh)",
-      "Deep-help 3s Command Center UX"
+      "Dual-repo security boundary (private Nun-root → public bis3946.github.io → Cloudflare)",
+      "Command Center v0.10.3 on SN2 with Cloudflare Named Tunnel HA",
+      "Ed25519 IP-independent Omni-Mesh identity + Root-gated node admission",
+      "aegisnet-hsm v0.2.1 / v0.3.0 (ML-DSA-65) / v0.3.1-beta published on crates.io",
+      "Local Qwen3.5-2B llama.cpp kernel + thermal-guarded SN2↔SN0 self-learning collector",
+      "LiGi v3.1 software prototype (45/45 tests, LT fountain + ML-KEM-1024) + first optical trial",
+      "Obsidian-First Sovereign Tracking Protocol + local Ed25519 signed vault backups"
     ],
     "in_progress": [
-      "Controlled expansion toward 50+ production nodes",
-      "Observer→Operator promotion wave (contribution-based)",
-      "Omni-Mesh Tangle multi-node heartbeats",
-      "Self-improve task redistribution across capability bands",
-      "Vault knowledge + Drive sync into SN2 Obsidian mindmap"
+      "SN0 (S25 Ultra) USB/Wi-Fi link stabilization & edge deployment",
+      "Unified NuN Nexus desktop/edge companion application",
+      "Automated sanitized public status & tangle publisher",
+      "Functional Prototype integration milestone (target: 2026-12-23)"
     ],
     "next": [
-      "Lattice Beacon Phase 5.6 (after 5.5 ops stability)",
-      "Named tunnel HA + apply health SLA",
-      "Public work board (capability band tasks, no secrets)",
-      "Ana private pulse cadence on SN2 + public export-only",
-      "Melek immortal anchor CI gates",
-      "rclone Obsidian vault → Drive nightly",
-      "Quality gate UI for auto-admit scoring"
-    ]
-  },
-  "super_node_0": {
-    "host": "Samsung Galaxy S25 Ultra 5G / Termux",
-    "handle": "@bis3946",
-    "role": "Original mobile Root · biometric field command",
-    "cold_start": "QR from SN2 Command Center · Termux:Boot zero-command reboot"
-  },
-  "super_node_2": {
-    "host": "bis3946-pc",
-    "handle": "@bis3946",
-    "role": "Always-on dual Root · primary onboarding · public publish",
-    "os": "Ubuntu 24.04 LTS",
-    "onboarding_primary": true
-  },
-  "dual_command": true,
-  "command_center": {
-    "version": "0.9.0",
-    "local": "http://127.0.0.1:3960/",
-    "lan": "http://10.240.4.122:3960/",
-    "features": [
-      "dual_root",
-      "sn0_qr_cold_start",
-      "auto_admit",
-      "omni_mesh_tangle",
-      "work_schedule_self_improve",
-      "ana_aegis_melek_evolve",
-      "deep_help_3s",
-      "public_push"
-    ]
-  },
-  "knowledge_pulse": {
-    "updated_at": "2026-09-09T22:04:17Z",
-    "summary": "Iteration 4 · Dual command · SN2 onboarding · Omni-Mesh Tangle · Grok skill",
-    "sources": [
-      "Command Center v0.9",
-      "status.json",
-      "skills/grok-nun-node.md"
+      "Era Three event-triggered Active Inference edge loop (15W thermal envelope)",
+      "LiGi physical screen-to-camera benchmark suite (M4)",
+      "AegisNet ImmuneOS standalone companion & Android SKU",
+      "Multi-node Omni-Mesh Tangle recovery & public work board"
     ]
   },
   "onboarding": {
     "primary_host": "super_node_2",
     "apply_url": "https://apply.nun.nexus/apply",
     "beta_form": "https://nun.nexus/beta",
+    "repo_url": "https://github.com/bis3946/nun-omni-mesh-onboarding",
     "pipeline": [
-      "public form → apply.nun.nexus",
-      "private intake",
-      "SN2 process_pending / auto-admit",
-      "merge-only public ledger by node_hash",
-      "integrity gate",
-      "public push",
-      "optional tangle join_confirm tip"
-    ],
-    "auto_admit_default": true,
-    "auto_push_default": false
+      "Public form → apply.nun.nexus",
+      "Private intake in Nun-root",
+      "Root-gated Ed25519 / admission verification",
+      "Merge-only sanitized export to nodes-public.json",
+      "Pre-push secret & JSON integrity gate",
+      "Cloudflare edge delivery on nun.nexus"
+    ]
   },
   "omni_mesh_tangle": {
     "protocol": "NuN-Omni-Mesh-Tangle-v1",
     "public_url": "https://nun.nexus/tangle-public.json",
     "state": "active",
-    "note": "SN2 seeds tips; nodes emit public-safe heartbeats/acks"
+    "note": "Public-safe DAG tips and node edges only; no private payloads or pq_sim signatures."
+  },
+  "public_surfaces": {
+    "portal": "https://nun.nexus",
+    "live_health": "https://api.nun.nexus/api/health",
+    "command_center": "https://cc.nun.nexus",
+    "crates_hsm": "https://crates.io/crates/aegisnet-hsm",
+    "onboarding_repo": "https://github.com/bis3946/nun-omni-mesh-onboarding"
   },
   "skills": {
     "index": "https://nun.nexus/skills/index.json",

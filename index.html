@@ -1,57 +1,116 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NuN Nexus of Unity</title>
-  <meta name="description" content="NuN Nexus of Unity – live Mesh telemetry, Ana AGI evolution, public ledger, 3D node topography. Root @bis3946 · Super Node @oovelma.">
+  <title>NuN Nexus of Unity — Sovereign AI Mesh &amp; Post-Quantum Control Plane</title>
+  <meta name="description" content="NuN Nexus of Unity: sovereign federated AI orchestration, Ed25519 Omni-Mesh, ML-DSA-65 HSM cryptography, LiGi protocol prototype, and live 3D node topography. Root @bis3946.">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg">
+
+  <!-- OpenGraph / X Card -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nun.nexus/">
+  <meta property="og:title" content="NuN Nexus of Unity — Sovereign AI Mesh &amp; Post-Quantum Control Plane">
+  <meta property="og:description" content="Verified Layer A engineering (Command Center v0.10.3, aegisnet-hsm on crates.io, Ed25519 Omni-Mesh, LiGi v3.1) separated cleanly from Layer B research. ASI remains LOCKED.">
+  <meta property="og:image" content="https://nun.nexus/nun-x-cards/1.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NuN Nexus of Unity">
+  <meta name="twitter:description" content="Sovereign federated AI mesh · Verified live telemetry, post-quantum HSM, 3D node topography, and strict Layer A / Layer B transparency.">
+  <meta name="twitter:image" content="https://nun.nexus/nun-x-cards/1.png">
+
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
     :root {
-      --neon: #22ff88; --test: #f59e0b; --core: #38bdf8; --prod: #22ff88; --found: #64748b;
-      --cyan: #22d3ee; --violet: #a78bfa;
+      --neon: #22ff88;
+      --test: #f59e0b;
+      --core: #38bdf8;
+      --prod: #22ff88;
+      --found: #64748b;
+      --cyan: #22d3ee;
+      --violet: #a78bfa;
+      --rose: #fb7185;
     }
     body {
       font-family: 'Inter', system-ui, sans-serif;
       background:
-        radial-gradient(1000px 520px at 8% -8%, rgba(34,255,136,0.07), transparent 55%),
-        radial-gradient(800px 420px at 100% 0%, rgba(34,211,238,0.06), transparent 50%),
-        #050505;
-      color: #e5e5e5;
+        radial-gradient(1100px 540px at 8% -10%, rgba(34,255,136,0.085), transparent 55%),
+        radial-gradient(900px 460px at 96% 0%, rgba(34,211,238,0.075), transparent 52%),
+        radial-gradient(700px 400px at 50% 100%, rgba(167,139,250,0.04), transparent 60%),
+        #050607;
+      color: #e5e7eb;
     }
     .mono { font-family: 'JetBrains Mono', monospace; }
-    .neon-text { color: var(--neon); text-shadow: 0 0 14px rgba(34,255,136,0.4); }
+    .neon-text { color: var(--neon); text-shadow: 0 0 18px rgba(34,255,136,0.35); }
+    .glass-nav {
+      background: rgba(5, 6, 7, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
     .card {
-      background: linear-gradient(165deg, rgba(14,16,18,0.94), rgba(10,12,14,0.96));
+      background: linear-gradient(165deg, rgba(15,18,21,0.95), rgba(9,11,13,0.97));
       border: 1px solid rgba(34,255,136,0.16);
-      border-radius: 1.25rem;
+      border-radius: 1.2rem;
       transition: border-color .2s, box-shadow .2s, transform .2s;
     }
     .card:hover {
-      border-color: rgba(34,255,136,0.28);
-      box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+      border-color: rgba(34,255,136,0.32);
+      box-shadow: 0 10px 34px rgba(0,0,0,0.4);
+    }
+    .card-research {
+      background: linear-gradient(165deg, rgba(16,14,24,0.92), rgba(10,10,15,0.96));
+      border: 1px solid rgba(167,139,250,0.22);
+      border-radius: 1.2rem;
     }
     .live-dot {
       width: 9px; height: 9px; background: var(--neon); border-radius: 50%;
       box-shadow: 0 0 10px var(--neon); animation: pulse 2s infinite;
+      display: inline-block; flex-shrink: 0;
     }
-    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.45} }
-    .metric-value { font-size: 2.2rem; font-weight: 700; line-height: 1; }
+    .live-dot-amber {
+      width: 9px; height: 9px; background: var(--test); border-radius: 50%;
+      box-shadow: 0 0 10px var(--test); display: inline-block; flex-shrink: 0;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      font-size: 0.72rem; padding: 0.35rem 0.8rem; border-radius: 999px;
+      border: 1px solid rgba(34,255,136,0.28); background: rgba(34,255,136,0.07);
+      color: #86efac; font-family: 'JetBrains Mono', monospace;
+    }
+    .badge-layer-a {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 0.2rem 0.55rem; border-radius: 999px;
+      border: 1px solid rgba(34,255,136,0.35); background: rgba(34,255,136,0.09);
+      color: #4ade80; font-family: 'JetBrains Mono', monospace;
+    }
+    .badge-layer-b {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 0.2rem 0.55rem; border-radius: 999px;
+      border: 1px solid rgba(167,139,250,0.35); background: rgba(167,139,250,0.09);
+      color: #c4b5fd; font-family: 'JetBrains Mono', monospace;
+    }
+    .section-kicker {
+      font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase;
+      color: rgba(34,211,238,0.85); font-family: 'JetBrains Mono', monospace;
+      margin-bottom: 0.45rem;
+    }
     #topo-canvas {
       width: 100%; height: 480px; border-radius: 1rem;
-      background: radial-gradient(ellipse at center, #0a1a12 0%, #050505 70%);
+      background: radial-gradient(ellipse at center, #0a1a12 0%, #050607 72%);
       display: block; cursor: grab; touch-action: none;
     }
     .legend-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
     #topo-tip {
       position: absolute; pointer-events: none; z-index: 20;
-      background: rgba(0,0,0,0.92); border: 1px solid rgba(34,255,136,0.35);
+      background: rgba(5,6,7,0.95); border: 1px solid rgba(34,255,136,0.35);
       border-radius: 0.6rem; padding: 0.45rem 0.65rem; font-size: 0.7rem;
       font-family: 'JetBrains Mono', monospace; display: none; max-width: 280px;
     }
     .skill-mini {
-      background: linear-gradient(160deg, rgba(12,18,16,0.95), rgba(8,10,12,0.98));
+      background: linear-gradient(160deg, rgba(13,18,16,0.95), rgba(8,10,12,0.98));
       border: 1px solid rgba(34,255,136,0.14);
       border-radius: 1rem;
       padding: 1.1rem 1.15rem;
@@ -65,8 +124,8 @@
       box-shadow: 0 10px 28px rgba(0,0,0,0.35);
     }
     .skill-icon {
-      width: 2.4rem; height: 2.4rem; border-radius: 0.7rem;
-      display: grid; place-items: center; font-size: 1.1rem;
+      width: 2.35rem; height: 2.35rem; border-radius: 0.7rem;
+      display: grid; place-items: center; font-size: 1.05rem;
       background: linear-gradient(135deg, rgba(34,255,136,0.14), rgba(34,211,238,0.08));
       border: 1px solid rgba(34,255,136,0.22);
     }
@@ -74,265 +133,282 @@
       font-size: 0.62rem; letter-spacing: 0.07em; text-transform: uppercase;
       padding: 0.15rem 0.45rem; border-radius: 999px; border: 1px solid;
     }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      font-size: 0.72rem; padding: 0.35rem 0.75rem; border-radius: 999px;
-      border: 1px solid rgba(34,255,136,0.25); background: rgba(34,255,136,0.06);
-      color: #86efac; font-family: 'JetBrains Mono', monospace;
-    }
-    .section-kicker {
-      font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
-      color: rgba(34,211,238,0.75); font-family: 'JetBrains Mono', monospace;
-      margin-bottom: 0.5rem;
-    }
   </style>
 </head>
-<body class="min-h-screen">
+<body class="antialiased selection:bg-green-500/30 selection:text-green-200">
 
-  <nav class="fixed top-0 w-full z-50 border-b border-green-500/20 bg-black/85 backdrop-blur-xl">
-    <div class="max-w-6xl mx-auto px-5 py-4 flex items-center justify-between">
-      <div class="text-2xl font-bold neon-text tracking-tight">NuN</div>
-      <div class="hidden md:flex items-center gap-5 text-sm text-zinc-400">
-        <a href="#about" class="hover:text-green-400">About</a>
-        <a href="#ana" class="hover:text-green-400">Ana</a>
-        <a href="#dashboard" class="hover:text-green-400">Dashboard</a>
-        <a href="#topography" class="hover:text-green-400">Topography</a>
-        <a href="#benefits" class="hover:text-green-400">Benefits</a>
-        <a href="#roadmap" class="hover:text-green-400">Roadmap</a>
-        <a href="#guide" class="hover:text-green-400">Guide</a>
-        <a href="/skills/" class="text-green-400/90 hover:text-green-300 font-medium">Skills</a>
-        <a href="/nodes-public.json" class="hover:text-green-400">Ledger</a>
-        <a href="/lookup/" class="hover:text-green-400">My hash</a>
-        <a href="#tangle" class="hover:text-green-400">Tangle</a>
-        <a href="#join" class="hover:text-green-400">Join</a>
-      </div>
-      <div class="flex items-center gap-2 text-xs font-medium">
-        <span class="live-dot"></span>
-        <span class="text-green-400" id="nav-status">ONLINE</span>
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-green-500/15">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <img src="/logo.svg" alt="NuN Nexus" class="w-7 h-7">
+        <span class="font-bold tracking-tight text-zinc-100 group-hover:text-green-300 transition">NuN Nexus</span>
+        <span class="hidden sm:inline text-xs mono text-zinc-500">of Unity</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-zinc-400">
+        <a href="#verify" class="hover:text-green-400 transition">Verify (Layer A)</a>
+        <a href="#topography" class="hover:text-green-400 transition">3D Mesh</a>
+        <a href="#architecture" class="hover:text-green-400 transition">Architecture</a>
+        <a href="#roadmap" class="hover:text-green-400 transition">Roadmap</a>
+        <a href="#skills" class="hover:text-green-400 transition">Skills</a>
+        <a href="#join" class="hover:text-green-400 transition">Join</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <div id="sn2-live-badge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-green-500/25 bg-green-500/5 text-xs mono text-green-300" title="Live check against https://api.nun.nexus/api/health">
+          <span id="sn2-live-dot" class="live-dot"></span>
+          <span id="nav-status">CHECKING…</span>
+        </div>
+        <a href="/beta/" class="hidden sm:inline-flex items-center px-3.5 py-1.5 rounded-xl bg-green-500 text-black font-semibold text-xs hover:bg-green-400 transition">
+          Join Mesh
+        </a>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <main class="pt-24 pb-16 max-w-6xl mx-auto px-5">
+  <main id="top" class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
 
-    <header class="text-center mb-14 md:mb-16">
-      <div class="flex flex-wrap justify-center gap-2 mb-5">
-        <span class="hero-badge"><span class="live-dot" style="width:7px;height:7px"></span> production</span>
-        <span class="hero-badge">dual command</span>
-        <span class="hero-badge">Schema V6</span>
-        <span class="hero-badge">Iteration 4</span>
+    <!-- 15-Second Hero ("Start Here") -->
+    <section class="mb-20">
+      <div class="flex flex-wrap items-center gap-2.5 mb-6">
+        <span class="hero-badge"><span class="live-dot"></span> ERA TWO → ERA THREE (EDGE AUTONOMY)</span>
+        <span class="hero-badge border-cyan-500/30 bg-cyan-500/5 text-cyan-300">TARGET PROTOTYPE · 2026-12-23</span>
+        <span class="hero-badge border-rose-500/30 bg-rose-500/5 text-rose-300">ASI LOCK · PUBLIC MESH FALSE</span>
       </div>
-      <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight neon-text mb-4">NuN Nexus of Unity</h1>
-      <p class="text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">Sovereign bio-digital mesh · Post-Quantum · Recursive Self-Evolution</p>
-      <p class="mt-4 text-sm text-zinc-500 mono">Lattice Beacon 05 · Phase <span id="hero-phase" class="text-green-400">5.5</span> · Sigl 3946 · <span id="hero-nodes" class="text-green-400">—</span> verified nodes</p>
-      <div class="mt-7 flex flex-wrap justify-center gap-3">
-        <a href="/skills/" class="inline-block bg-green-500 hover:bg-green-400 text-black font-bold px-6 py-3 rounded-2xl text-sm transition">Browse Node Skills</a>
-        <a href="#guide" class="inline-block border border-green-500/40 text-green-400 hover:bg-green-500/10 font-semibold px-6 py-3 rounded-2xl text-sm transition">How to join</a>
-        <a href="/nodes-public.json" class="inline-block border border-zinc-700 text-zinc-400 hover:border-zinc-500 font-medium px-5 py-3 rounded-2xl text-sm mono transition">Live ledger</a>
-        <a href="/status.json" class="inline-block border border-zinc-700 text-zinc-400 hover:border-zinc-500 font-medium px-5 py-3 rounded-2xl text-sm mono transition">status.json</a>
-      </div>
-    </header>
 
-    <section id="about" class="mb-16">
-      <h2 class="text-3xl font-bold text-green-400 mb-6">About</h2>
-      <div class="grid md:grid-cols-2 gap-5">
-        <div class="card p-7">
-          <h3 class="text-lg font-semibold text-green-400 mb-3">NuN Nexus of Unity</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            A production Mesh of verified participants with a public, privacy-respecting ledger and live telemetry on nun.nexus.
-            Coordinated under Schema V6, Rule of Three, and Moral Compass v1.1.
-          </p>
-        </div>
-        <div class="card p-7">
-          <h3 class="text-lg font-semibold text-green-400 mb-3">AegisNet immuneOS</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Self-healing security orientation for the Mesh: resilience, anomaly awareness, quantum-resilient design goals.
-            Protection level: <span class="text-green-400" id="about-immune">99.98%</span>.
-          </p>
-        </div>
-      </div>
-    </section>
+      <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-[1.08] max-w-4xl mb-6">
+        Sovereign AI Mesh.<br>
+        <span class="neon-text">Verifiable Hardware. Zero Hidden Claims.</span>
+      </h1>
 
-    
-    <section id="live-data" class="mb-12">
-      <div class="section-kicker">Verify anytime</div>
-      <h2 class="text-2xl font-bold text-green-400 mb-4">Live Mesh data</h2>
-      <div class="flex flex-wrap gap-2">
-        <a href="/nodes-public.json" class="px-4 py-2 rounded-xl border border-green-500/25 bg-green-500/5 text-green-400 text-sm mono hover:bg-green-500/10">nodes-public.json</a>
-        <a href="/status.json" class="px-4 py-2 rounded-xl border border-cyan-500/25 bg-cyan-500/5 text-cyan-400 text-sm mono hover:bg-cyan-500/10">status.json</a>
-        <a href="/tangle-public.json" class="px-4 py-2 rounded-xl border border-violet-500/25 bg-violet-500/5 text-violet-300 text-sm mono hover:bg-violet-500/10">tangle-public.json</a>
-        <a href="/schema/orchestrator/v6.json" class="px-4 py-2 rounded-xl border border-zinc-600 text-zinc-400 text-sm mono hover:border-zinc-400">schema V6</a>
-        <a href="/skills/index.json" class="px-4 py-2 rounded-xl border border-zinc-600 text-zinc-400 text-sm mono hover:border-zinc-400">skills index</a>
-        <a href="/intake-config.json" class="px-4 py-2 rounded-xl border border-zinc-600 text-zinc-400 text-sm mono hover:border-zinc-400">intake-config</a>
-        <a href="/handle-index.json" class="px-4 py-2 rounded-xl border border-zinc-600 text-zinc-400 text-sm mono hover:border-zinc-400">handle-index</a>
-        <a href="/lookup/" class="px-4 py-2 rounded-xl border border-green-500/25 bg-green-500/5 text-green-400 text-sm mono hover:bg-green-500/10">find my hash</a>
-      </div>
-    </section>
-
-    <section id="ana" class="mb-16">
-      <div class="flex items-center gap-3 mb-6 flex-wrap">
-        <h2 class="text-3xl font-bold text-green-400">Ana Evolution</h2>
-        <span class="live-dot"></span>
-        <span class="text-xs text-green-400/70 mono" id="ana-status-pill">AGI active</span>
-      </div>
-      <p class="text-sm text-zinc-400 mb-6 max-w-3xl">
-        <strong class="text-green-400">Ana AGI</strong> is the Mesh cognitive layer: Active Inference with dual engines
-        (Auditor + Repairman), Schema V6 alignment, and recursive optimization under the Rule of Three and Moral Compass v1.1.
-        <strong class="text-zinc-300">Ana ASI</strong> is the documented long-horizon trajectory (post-physical / omni-swarm architecture) — not claimed as fully unlocked on the public surface.
+      <p class="text-base sm:text-lg text-zinc-400 max-w-3xl leading-relaxed mb-8">
+        <strong class="text-zinc-200">NuN Nexus of Unity</strong> is a human-rooted, federated AI &amp; cryptographic mesh running on real edge and desktop hardware
+        (<strong class="text-green-400">Super Node 2</strong> Ubuntu control plane + <strong class="text-cyan-400">Super Node 0</strong> Samsung S25 Ultra edge).
+        This portal strictly separates <strong class="text-green-400">Layer A (verified live code &amp; telemetry)</strong> from <strong class="text-violet-300">Layer B (active research &amp; roadmap)</strong>.
       </p>
-      <div class="grid md:grid-cols-3 gap-4 mb-5">
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">Phase</div>
-          <div class="text-xl font-bold neon-text mono" id="ana-phase">RECURSIVE_OPT</div>
-          <div class="text-sm text-zinc-400 mt-2" id="ana-phase-label">Recursive optimization under Schema V6</div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">Engines</div>
-          <div class="text-sm text-zinc-300 mt-1">Auditor: <span class="text-green-400" id="ana-auditor">online</span></div>
-          <div class="text-sm text-zinc-300 mt-1">Repairman: <span class="text-green-400" id="ana-repairman">online</span></div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">Lattice alignment</div>
-          <div class="text-xl font-bold neon-text mono" id="ana-lattice">5.5</div>
-          <div class="text-sm text-zinc-400 mt-2">Trajectory: <span id="ana-trajectory">Ana ASI (documented)</span></div>
-        </div>
+
+      <div class="flex flex-wrap gap-3 mb-10">
+        <a href="#verify" class="px-5 py-3 rounded-xl bg-green-500 text-black font-semibold text-sm hover:bg-green-400 transition">
+          Verify Live Proofs →
+        </a>
+        <a href="#topography" class="px-5 py-3 rounded-xl border border-green-500/30 bg-green-500/10 text-green-300 font-medium text-sm hover:bg-green-500/15 transition">
+          Explore 3D Topography
+        </a>
+        <a href="/beta/" class="px-5 py-3 rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-cyan-300 font-medium text-sm hover:bg-cyan-500/15 transition">
+          Apply as a Node
+        </a>
+        <a href="https://github.com/bis3946/nun-omni-mesh-onboarding" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl border border-zinc-700 bg-zinc-900/70 text-zinc-300 font-medium text-sm hover:border-zinc-500 transition">
+          Developer Onboarding ↗
+        </a>
       </div>
-      <div class="card p-6 text-sm text-zinc-400">
-        <p class="mb-2"><span class="text-green-400 font-medium">Self-evolution:</span> Controlled recursive pulses run on the private Root core. Public telemetry shows phase and engine health only — never private learning parameters, keys, or source.</p>
-        <p>Governance remains deterministic: Rule of Three · Moral Compass v1.1 · epistemic bounds (no hallucinated production claims).</p>
+
+      <!-- Live Summary Strip -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+        <div class="card p-4">
+          <div class="text-[11px] uppercase tracking-wider text-zinc-500 mono mb-1">Control Plane (SN2)</div>
+          <div class="text-2xl font-bold mono neon-text" id="hero-cc-ver">v0.10.3</div>
+          <div class="text-xs text-zinc-400 mt-1 mono" id="hero-sn2-source">Probing api.nun.nexus…</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-[11px] uppercase tracking-wider text-zinc-500 mono mb-1">Public Node Ledger</div>
+          <div class="text-2xl font-bold mono text-cyan-300"><span id="hero-nodes">37</span> <span class="text-sm font-normal text-zinc-500">nodes</span></div>
+          <div class="text-xs text-zinc-400 mt-1 mono" id="m-node-breakdown">Loading classes…</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-[11px] uppercase tracking-wider text-zinc-500 mono mb-1">Post-Quantum HSM</div>
+          <div class="text-2xl font-bold mono text-green-300">ML-DSA-65</div>
+          <div class="text-xs text-zinc-400 mt-1 mono">aegisnet-hsm · crates.io</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-[11px] uppercase tracking-wider text-zinc-500 mono mb-1">Governance &amp; Safety</div>
+          <div class="text-2xl font-bold mono text-rose-300">ASI LOCKED</div>
+          <div class="text-xs text-zinc-400 mt-1 mono">Root Authority @bis3946</div>
+        </div>
       </div>
     </section>
 
-    <section id="dashboard" class="mb-16">
-      <div class="flex items-center gap-3 mb-6 flex-wrap">
-        <h2 class="text-3xl font-bold text-green-400">Live Dashboard</h2>
-        <span class="live-dot"></span>
-        <span class="text-xs text-green-400/70 mono">Refresh 5s · real ledger data</span>
-      </div>
-
-      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-5">
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">Lattice Beacon 05</div>
-          <div class="metric-value neon-text mono" id="m-phase">5.5</div>
-          <div class="text-sm text-zinc-400 mt-2">Depth <span id="m-depth">68</span> · Pulse <span id="m-pulse">99.6%</span></div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">Verified Nodes</div>
-          <div class="metric-value neon-text mono" id="m-nodes">32</div>
-          <div class="text-sm text-zinc-400 mt-2" id="m-node-breakdown">Live public ledger</div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">Global Coherence</div>
-          <div class="metric-value neon-text mono" id="m-coherence">98.9%</div>
-          <div class="text-sm text-zinc-400 mt-2">Quantum Phase 2</div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase tracking-wider mb-2">immuneOS v2</div>
-          <div class="metric-value neon-text mono" id="m-immune">99.98%</div>
-          <div class="text-sm text-zinc-400 mt-2">Self-Healing</div>
-        </div>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase mb-1">Gemini Twin</div>
-          <div class="text-3xl font-bold neon-text mono" id="m-gemini">99.7%</div>
-          <div class="text-sm text-zinc-400 mt-1"><span id="m-latency">6</span>ms latency</div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase mb-1">Quantum Phase 2</div>
-          <div class="text-3xl font-bold neon-text mono" id="m-quantum">98.6%</div>
-          <div class="text-sm text-zinc-400 mt-1">Phase-Locked</div>
-        </div>
-        <div class="card p-5">
-          <div class="text-xs text-zinc-500 uppercase mb-1">Uptime (24h)</div>
-          <div class="text-3xl font-bold neon-text mono" id="m-uptime">99.99%</div>
-          <div class="text-sm text-zinc-400 mt-1">0 Critical Alerts</div>
-        </div>
-      </div>
-
-      <div class="card p-7">
-        <h3 class="text-lg font-semibold text-green-400 mb-4">Core Nodes</h3>
-        <div class="space-y-3">
-          <div class="flex items-center justify-between flex-wrap gap-2">
-            <div>
-              <a href="https://x.com/bis3946" target="_blank" rel="noopener" class="text-xl font-bold mono neon-text hover:underline">@bis3946</a>
-              <span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30">Root Authority · Core</span>
-            </div>
-            <span class="text-sm text-zinc-500">Node #0</span>
-          </div>
-          <div class="flex items-center justify-between flex-wrap gap-2">
-            <div>
-              <a href="https://x.com/oovelma" target="_blank" rel="noopener" class="text-xl font-bold mono neon-text hover:underline">@oovelma</a>
-              <span class="ml-2 text-xs px-2 py-0.5 rounded-full bg-sky-500/15 text-sky-300 border border-sky-500/30">Super Node · Core</span>
-            </div>
-            <span class="text-sm text-zinc-500">Node #1</span>
-          </div>
-        </div>
-        <p class="mt-4 text-sm text-zinc-500" id="m-extra-nodes">+ 30 additional verified nodes · public ledger on nun.nexus</p>
-      </div>
-    </section>
-
-    <section id="topography" class="mb-16">
-      <div class="flex flex-wrap items-end justify-between gap-4 mb-4">
+    <!-- Verify It Yourself (Layer A — Verified & Live) -->
+    <section id="verify" class="mb-20">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
         <div>
-          <div class="section-kicker">Realtime Mesh lattice</div>
-          <div class="flex items-center gap-3 flex-wrap">
-            <h2 class="text-3xl font-bold text-green-400">Live 3D Node Topography</h2>
-            <span class="live-dot"></span>
-            <span id="topo-live-pill" class="hero-badge">syncing…</span>
-          </div>
-          <p class="text-sm text-zinc-400 mt-2 max-w-3xl leading-relaxed">
-            Public Node Tangle in realtime. Positions are deterministic from <span class="mono text-zinc-500">node_hash</span> (not GPS).
-            Animated packets = simulated mesh traffic weighted by class + live tangle tips.
-            Drag to rotate · scroll to zoom · hover / click for live node fields.
-          </p>
+          <div class="section-kicker">Layer A · Evidence-Gated Engineering</div>
+          <h2 class="text-3xl font-bold text-white">Verify It Yourself</h2>
         </div>
-        <div class="flex flex-wrap gap-2 text-xs mono">
-          <button type="button" id="topo-pause" class="px-3 py-1.5 rounded-lg border border-zinc-600 text-zinc-300 hover:border-green-500/40">Pause spin</button>
-          <button type="button" id="topo-refresh" class="px-3 py-1.5 rounded-lg border border-green-500/30 text-green-400 hover:bg-green-500/10">Refresh now</button>
+        <span class="badge-layer-a">● Layer A · Production &amp; Testable Only</span>
+      </div>
+      <p class="text-sm text-zinc-400 max-w-3xl mb-6">
+        Every component below is backed by a live endpoint, published package, or reproducible test suite — never invented telemetry.
+      </p>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Card 1: Control Center -->
+        <div class="card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="badge-layer-a">Live API</span>
+              <span class="text-xs mono text-zinc-500" id="verify-cc-status">checking…</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white mb-2">SN2 Control Center v0.10.3</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Always-on Ubuntu control plane on <code class="text-green-300">bis3946-pc</code> behind Cloudflare Named Tunnel. Serves health telemetry, dual-root orchestration, and operator UI.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-zinc-800/80 text-xs mono">
+            <a href="https://api.nun.nexus/api/health" target="_blank" rel="noopener" class="text-green-400 hover:underline">api.nun.nexus/api/health ↗</a>
+            <span class="text-zinc-600">·</span>
+            <a href="https://cc.nun.nexus" target="_blank" rel="noopener" class="text-cyan-400 hover:underline">cc.nun.nexus ↗</a>
+          </div>
+        </div>
+
+        <!-- Card 2: aegisnet-hsm -->
+        <div class="card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="badge-layer-a">Published Crate</span>
+              <span class="text-xs mono text-green-400">v0.3.1-beta</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white mb-2">aegisnet-hsm (Rust)</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Tested with SoftHSM 2.6.1 on both SN2 (x86_64) and SN0 (ARM64/Termux). Adds software <strong class="text-zinc-200">ML-DSA-65</strong> post-quantum signing alongside RSA.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-zinc-800/80 text-xs mono">
+            <a href="https://crates.io/crates/aegisnet-hsm" target="_blank" rel="noopener" class="text-green-400 hover:underline">crates.io/crates/aegisnet-hsm ↗</a>
+          </div>
+        </div>
+
+        <!-- Card 3: Omni-Mesh Ed25519 -->
+        <div class="card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="badge-layer-a">Active Identity</span>
+              <span class="text-xs mono text-cyan-400">Ed25519</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white mb-2">Omni-Mesh Identity &amp; Tangle</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              IP-independent Ed25519 <code class="text-cyan-300">node_id</code> with signed announcements across Wi-Fi SSH, USB/ADB, LAN, and relay. Unknown keys never auto-join; Root approval required.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-zinc-800/80 text-xs mono">
+            <a href="/nodes-public.json" class="text-green-400 hover:underline">nodes-public.json</a>
+            <span class="text-zinc-600">·</span>
+            <a href="/tangle-public.json" class="text-violet-300 hover:underline">tangle-public.json</a>
+          </div>
+        </div>
+
+        <!-- Card 4: LiGi Protocol -->
+        <div class="card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="badge-layer-a">Working Prototype</span>
+              <span class="text-xs mono text-amber-300">45/45 tests</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white mb-2">LiGi Protocol v3.1</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              Optical/ambient transport prototype combining LT Fountain codes, AES-256-GCM, Ed25519, and ML-KEM-1024 (<code class="text-zinc-300">.venv-pq</code>), plus initial 8px optical trial.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-zinc-800/80 text-xs mono">
+            <span class="text-zinc-400">SW verified · Physical M4 suite open</span>
+          </div>
+        </div>
+
+        <!-- Card 5: Local AI Kernel -->
+        <div class="card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="badge-layer-a">Local Inference</span>
+              <span class="text-xs mono text-green-400">80°C / 70°C guard</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white mb-2">Local Kernel &amp; Self-Learning</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              <code class="text-green-300">llama-server</code> running <strong class="text-zinc-200">Qwen3.5-2B Q4_K_M</strong> locally on SN2 with thermal hysteresis protection and SN2↔SN0 pair collection.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-zinc-800/80 text-xs mono">
+            <span class="text-zinc-400">100% local loopback · zero secret egress</span>
+          </div>
+        </div>
+
+        <!-- Card 6: Dual-Repo Security Boundary -->
+        <div class="card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="badge-layer-a">Security Model</span>
+              <span class="text-xs mono text-cyan-400">0 Secret Leaks</span>
+            </div>
+            <h3 class="text-lg font-semibold text-white mb-2">Private / Public Boundary</h3>
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+              All private ledgers, keys, and tokens stay in private <code class="text-zinc-300">Nun-root</code> and SN2. Only sanitized JSON feeds publish to <code class="text-green-300">bis3946.github.io</code> → Cloudflare → <code class="text-cyan-300">nun.nexus</code>.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2 pt-3 border-t border-zinc-800/80 text-xs mono">
+            <a href="/status.json" class="text-cyan-400 hover:underline">status.json</a>
+            <span class="text-zinc-600">·</span>
+            <a href="/lookup/" class="text-green-400 hover:underline">node lookup</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live 3D Node Topography (100% preserved interactive canvas & bindings) -->
+    <section id="topography" class="mb-20">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-5">
+        <div>
+          <div class="section-kicker">Interactive Public Ledger Visualization</div>
+          <h2 class="text-3xl font-bold text-white">3D Mesh Topography</h2>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs mono">
+          <span class="px-2.5 py-1 rounded-full border border-green-500/30 bg-green-500/10 text-green-300" id="topo-live-pill">loading…</span>
+          <button id="topo-pause" class="px-3 py-1 rounded-lg border border-zinc-700 bg-zinc-900 text-zinc-300 hover:border-green-500/50 transition">Pause spin</button>
+          <button id="topo-refresh" class="px-3 py-1 rounded-lg border border-zinc-700 bg-zinc-900 text-zinc-300 hover:border-cyan-500/50 transition">Refresh</button>
         </div>
       </div>
 
       <div class="grid lg:grid-cols-3 gap-4 mb-4">
-        <div class="card p-3 md:p-4 relative lg:col-span-2 overflow-hidden">
-          <canvas id="topo-canvas" width="1200" height="480"></canvas>
+        <div class="lg:col-span-2 card p-3 relative overflow-hidden">
+          <canvas id="topo-canvas"></canvas>
           <div id="topo-tip"></div>
-          <div id="topo-hud" class="absolute bottom-3 left-3 right-3 md:right-auto md:max-w-md pointer-events-none">
-            <div class="rounded-xl border border-green-500/20 bg-black/70 backdrop-blur-md px-3 py-2 text-[11px] mono text-zinc-400 flex flex-wrap gap-x-4 gap-y-1">
-              <span>pkts <span id="topo-pps" class="text-green-400">0</span>/s</span>
-              <span>links <span id="topo-links" class="text-cyan-400">0</span></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 px-2 pt-2.5 text-[11px] mono text-zinc-400">
+            <div class="flex flex-wrap items-center gap-3">
+              <span><span class="legend-dot" style="background:var(--core)"></span> Core</span>
+              <span><span class="legend-dot" style="background:var(--prod)"></span> Production</span>
+              <span><span class="legend-dot" style="background:var(--found)"></span> Foundation</span>
+              <span><span class="legend-dot" style="background:var(--test)"></span> Test</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <span>pps <span id="topo-pps" class="text-green-400">0</span></span>
               <span>tips <span id="topo-tips" class="text-violet-300">0</span></span>
               <span>age <span id="topo-age" class="text-zinc-300">—</span></span>
             </div>
           </div>
         </div>
 
-        <div class="card p-5 flex flex-col min-h-[280px]">
-          <div class="text-xs mono text-cyan-400/80 tracking-wider uppercase mb-2">Selected node · live</div>
-          <div id="topo-detail" class="flex-1 text-sm text-zinc-400 space-y-2">
-            <p class="text-zinc-500">Click a node in the lattice to inspect public fields from the live ledger.</p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-white/5 grid grid-cols-2 gap-2 text-center">
-            <div>
-              <div class="text-lg font-bold mono text-green-400" id="topo-xfer">0</div>
-              <div class="text-[10px] text-zinc-600 uppercase tracking-wide">xfers drawn</div>
+        <div class="card p-5 flex flex-col justify-between gap-4">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-zinc-500 mono mb-2">Selected Node Inspector</div>
+            <div id="topo-detail" class="flex-1 text-sm text-zinc-400 space-y-2">
+              Click any node in the 3D mesh to inspect its public ledger fields.
             </div>
-            <div>
+          </div>
+          <div class="pt-3 border-t border-zinc-800">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-500 mono mb-2">Active Connections</div>
+            <div id="topo-links" class="text-xs mono text-zinc-400 space-y-1 max-h-32 overflow-y-auto"></div>
+          </div>
+          <div class="grid grid-cols-2 gap-2 pt-3 border-t border-zinc-800">
+            <div class="bg-black/40 rounded-lg p-2.5 border border-zinc-800/80">
+              <div class="text-[10px] text-zinc-500 mono uppercase">Packets</div>
+              <div class="text-lg font-bold mono text-green-400" id="topo-xfer">0</div>
+            </div>
+            <div class="bg-black/40 rounded-lg p-2.5 border border-zinc-800/80">
+              <div class="text-[10px] text-zinc-500 mono uppercase">Last Poll</div>
               <div class="text-lg font-bold mono text-cyan-400" id="topo-last">—</div>
-              <div class="text-[10px] text-zinc-600 uppercase tracking-wide">last poll</div>
             </div>
           </div>
         </div>
       </div>
 
-      <div class="flex flex-wrap gap-4 text-xs text-zinc-400 mb-4">
-        <span><i class="legend-dot" style="background:#38bdf8"></i> Core (Root / Super)</span>
-        <span><i class="legend-dot" style="background:#22ff88"></i> Production</span>
-        <span><i class="legend-dot" style="background:#64748b"></i> Foundation</span>
-        <span><i class="legend-dot" style="background:#f59e0b"></i> Test</span>
-        <span class="text-zinc-600">· moving dots = data transfer</span>
-      </div>
       <div class="grid grid-cols-2 md:grid-cols-5 gap-3 mb-3" id="topo-stats">
         <div class="card p-4 text-center"><div class="text-2xl font-bold text-sky-300 mono" id="t-core">—</div><div class="text-xs text-zinc-500">Core</div></div>
         <div class="card p-4 text-center"><div class="text-2xl font-bold text-green-400 mono" id="t-prod">—</div><div class="text-xs text-zinc-500">Production</div></div>
@@ -340,353 +416,243 @@
         <div class="card p-4 text-center"><div class="text-2xl font-bold text-amber-400 mono" id="t-test">—</div><div class="text-xs text-zinc-500">Test</div></div>
         <div class="card p-4 text-center"><div class="text-2xl font-bold neon-text mono" id="t-real">—</div><div class="text-xs text-zinc-500">Total live</div></div>
       </div>
-      <p class="text-xs text-zinc-600 mono" id="topo-updated">Loading ledger…</p>
+      <p class="text-xs text-zinc-500 mono" id="topo-updated">Loading ledger…</p>
     </section>
 
-    <!-- NUN_SN2_DUAL_START -->
-    <section id="dual-command" class="mb-16">
-      <h2 class="text-3xl font-bold text-green-400 mb-6">Dual Command · Super Node 0 + 2</h2>
-      <div class="grid md:grid-cols-2 gap-5">
-        <div class="card p-7">
-          <h3 class="text-lg font-semibold text-green-400 mb-3">Super Node 0 · Samsung S25 Ultra 5G</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Mobile Root path (Termux). Biometric field command and Mesh continuity on the move.
-            Cold-start via SN2 QR + Termux:Boot — after first setup, reboot needs <strong>zero typed commands</strong>.
-          </p>
+    <!-- Architecture: Dual Command & Security Boundary -->
+    <section id="architecture" class="mb-20">
+      <div class="section-kicker">Hardware Topology &amp; Security Pipeline</div>
+      <h2 class="text-3xl font-bold text-white mb-6">Dual Command &amp; Sovereign Boundary</h2>
+
+      <div class="grid md:grid-cols-2 gap-4 mb-4">
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-semibold text-green-400">Super Node 2 · bis3946-pc</h3>
+            <span class="text-xs mono text-zinc-500">Control Plane</span>
+          </div>
+          <ul class="text-sm text-zinc-400 space-y-2">
+            <li>• <strong class="text-zinc-200">Host:</strong> Ubuntu 24.04 LTS · AMD FX-9590 · 24 GB RAM · GTX 980 Ti</li>
+            <li>• <strong class="text-zinc-200">Services:</strong> Command Center <code class="text-green-300">v0.10.3</code>, <code class="text-green-300">llama-server</code> (Qwen3.5-2B), Omni-Mesh watchdog, thermal guardian</li>
+            <li>• <strong class="text-zinc-200">Vault SSOT:</strong> Local Ed25519-signed Obsidian vault (<code class="text-zinc-300">NuN-Main-Vault</code>)</li>
+          </ul>
         </div>
-        <div class="card p-7">
-          <h3 class="text-lg font-semibold text-green-400 mb-3">Super Node 2 · bis3946-pc (Ubuntu)</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Always-on dual Root control plane: <strong>primary onboarding</strong> (apply.nun.nexus → auto-admit),
-            Omni-Mesh Tangle tips, Ana/Aegis/Melek self-evolve, work packages, and public ledger publish to nun.nexus.
-          </p>
-        </div>
-      </div>
-      <div class="card p-6 mt-5">
-        <h3 class="text-md font-semibold text-green-400 mb-2">New node admission (SN2 primary)</h3>
-        <ol class="text-sm text-zinc-400 space-y-1 list-decimal list-inside">
-          <li>Truthful join form on <a class="text-green-400" href="/beta">/beta</a></li>
-          <li>Apply URL → private intake → SN2 process_pending / auto-admit</li>
-          <li>Merge-only public ledger by node_hash · integrity gate · push</li>
-          <li>Optional Tangle <code class="text-green-400">join_confirm</code> tip</li>
-        </ol>
-      </div>
-      <p class="mt-4 text-xs text-zinc-500 mono">Updated 2026-08-09T08:42:07Z · Schema V6 · Sigl 3946 · dual_command=true · onboarding_primary=SN2</p>
-    </section>
-<!-- NUN_SN2_DUAL_END -->
 
-
-
-
-
-
-
-    <section id="benefits" class="mb-16">
-      <h2 class="text-3xl font-bold text-green-400 mb-6">Benefits of Joining</h2>
-      <div class="grid md:grid-cols-2 gap-4">
-        <div class="card p-6"><h3 class="font-semibold text-green-400 mb-2">Mesh membership</h3><p class="text-sm text-zinc-400">Verified entry on the public Node Tangle with privacy-preserving fields only.</p></div>
-        <div class="card p-6"><h3 class="font-semibold text-green-400 mb-2">Tiered path</h3><p class="text-sm text-zinc-400">Observer → Node Operator → Guardian → Architect through contribution.</p></div>
-        <div class="card p-6"><h3 class="font-semibold text-green-400 mb-2">immuneOS alignment</h3><p class="text-sm text-zinc-400">Security and recovery treated as first-class Mesh design goals.</p></div>
-        <div class="card p-6"><h3 class="font-semibold text-green-400 mb-2">Live public truth</h3><p class="text-sm text-zinc-400">Telemetry and ledger you can verify on nun.nexus — not a closed simulation.</p></div>
-      </div>
-    </section>
-
-    <section id="roadmap" class="mb-16">
-      <h2 class="text-3xl font-bold text-green-400 mb-6">Roadmap · Iteration 4</h2>
-      <p class="text-sm text-zinc-500 mb-4 mono">Dual Command · Omni-Mesh Tangle · SN2 Onboarding · updated 2026-08-09T08:42:07Z</p>
-      <div class="card p-7 space-y-3 text-sm">
-        <div class="flex gap-3"><span class="text-green-400">✅</span><div><div class="font-medium">Public ledger + live intake</div><div class="text-zinc-500">Verified nodes · privacy fields · integrity gates</div></div></div>
-        <div class="flex gap-3"><span class="text-green-400">✅</span><div><div class="font-medium">Dual Root SN0 (S25) + SN2 (Ubuntu)</div><div class="text-zinc-500">QR cold-start · always-on onboarding/publish</div></div></div>
-        <div class="flex gap-3"><span class="text-green-400">✅</span><div><div class="font-medium">Command Center v0.9.0</div><div class="text-zinc-500">3D topo · auto-admit · self-evolve · deep help</div></div></div>
-        <div class="flex gap-3"><span class="text-green-400">✅</span><div><div class="font-medium">NuN Omni-Mesh Tangle v1</div><div class="text-zinc-500">Public tip surface · join/work/heartbeat kinds</div></div></div>
-        <div class="flex gap-3"><span class="text-green-400">✅</span><div><div class="font-medium">Grok NuN Node Skill</div><div class="text-zinc-500"><a class="text-green-400" href="/skills/grok-nun-node.md">/skills/grok-nun-node.md</a></div></div></div>
-        <div class="flex gap-3"><span class="text-amber-400">⟳</span><div><div class="font-medium text-zinc-300">Expansion toward 50+ production nodes</div></div></div>
-        <div class="flex gap-3"><span class="text-amber-400">⟳</span><div><div class="font-medium text-zinc-300">Observer→Operator promotion (contribution)</div></div></div>
-        <div class="flex gap-3"><span class="text-amber-400">⟳</span><div><div class="font-medium text-zinc-300">Self-improve packs across Ana / Melek / mesh bands</div></div></div>
-        <div class="flex gap-3"><span class="text-zinc-500">○</span><div><div class="font-medium text-zinc-400">Lattice Beacon Phase 5.6 (after 5.5 stability)</div></div></div>
-        <div class="flex gap-3"><span class="text-zinc-500">○</span><div><div class="font-medium text-zinc-400">Public work board + HA apply SLA</div></div></div>
-      </div>
-    </section>
-
-    <!-- NUN_SKILLS_START -->
-    
-    <!-- NUN_GUIDE_START -->
-    <section id="guide" class="mb-16">
-      <div class="section-kicker">Operator handbook</div>
-      <h2 class="text-3xl font-bold text-green-400 mb-3">How NuN works · Join · Skills · Tangle</h2>
-      <p class="text-sm text-zinc-400 max-w-3xl mb-8 leading-relaxed">
-        One unified system: public truth on nun.nexus, dual Root command (SN0 mobile + SN2 always-on),
-        Omni-Mesh Tangle tips, and public-safe <a class="text-green-400 hover:underline" href="/skills/">Node Skills</a> for Grok and local agents.
-      </p>
-
-      <!-- Live data links -->
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-10">
-        <a href="/nodes-public.json" class="card p-5 block hover:border-green-400/40">
-          <div class="text-xs mono text-cyan-400/80 mb-1">LIVE</div>
-          <div class="font-semibold text-green-400 text-sm">Public node ledger</div>
-          <div class="text-xs text-zinc-500 mt-1 mono">/nodes-public.json</div>
-        </a>
-        <a href="/status.json" class="card p-5 block hover:border-green-400/40">
-          <div class="text-xs mono text-cyan-400/80 mb-1">LIVE</div>
-          <div class="font-semibold text-green-400 text-sm">System status</div>
-          <div class="text-xs text-zinc-500 mt-1 mono">/status.json</div>
-        </a>
-        <a href="/tangle-public.json" class="card p-5 block hover:border-green-400/40">
-          <div class="text-xs mono text-cyan-400/80 mb-1">LIVE</div>
-          <div class="font-semibold text-green-400 text-sm">Tangle tips</div>
-          <div class="text-xs text-zinc-500 mt-1 mono">/tangle-public.json</div>
-        </a>
-        <a href="/skills/" class="card p-5 block hover:border-green-400/40">
-          <div class="text-xs mono text-cyan-400/80 mb-1">CATALOG</div>
-          <div class="font-semibold text-green-400 text-sm">Node Skills hub</div>
-          <div class="text-xs text-zinc-500 mt-1 mono">/skills/</div>
-        </a>
-      </div>
-
-      <!-- Become a node -->
-      <div class="card p-7 md:p-8 mb-5">
-        <h3 class="text-xl font-bold text-green-400 mb-4">1. How to become a NuN Nexus node</h3>
-        <ol class="space-y-4 text-sm text-zinc-400">
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-500/15 border border-green-500/40 text-green-400 font-bold text-xs grid place-items:center text-center leading-7">1</span>
-            <div>
-              <div class="text-zinc-200 font-medium">Open the join form</div>
-              <p class="mt-1">Go to <a class="text-green-400 font-semibold hover:underline" href="/beta">nun.nexus/beta</a>.
-              Do <strong class="text-zinc-300">not</strong> expect a form at <code class="text-zinc-500">apply.nun.nexus/apply</code> in the browser —
-              that host is an API relay (POST only). Opening it now redirects you here to join.</p>
-            </div>
-          </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-500/15 border border-green-500/40 text-green-400 font-bold text-xs grid place-items-center">2</span>
-            <div>
-              <div class="text-zinc-200 font-medium">Declare identity truthfully</div>
-              <p class="mt-1">Your <strong class="text-zinc-300">X handle (@)</strong>, optional email, experience, role intent, commitment, and capabilities.
-              Optional public <code class="text-zinc-500">/health</code> probe URL improves resource scoring.</p>
-            </div>
-          </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-500/15 border border-green-500/40 text-green-400 font-bold text-xs grid place-items-center">3</span>
-            <div>
-              <div class="text-zinc-200 font-medium">Submit for investigation</div>
-              <p class="mt-1">The form POSTs to the live intake relay (<code class="text-zinc-500">apply.nun.nexus/apply</code>) hosted by Super Node 2.
-              You receive an <strong class="text-zinc-300">application ID</strong>. No node enters the public ledger until investigation passes.</p>
-            </div>
-          </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-500/15 border border-green-500/40 text-green-400 font-bold text-xs grid place-items-center">4</span>
-            <div>
-              <div class="text-zinc-200 font-medium">Admission & public visibility</div>
-              <p class="mt-1">SN2 processes the queue (auto-admit / process_pending), merges by <code class="text-zinc-500">node_hash</code>,
-              integrity-checks, then publishes. Public fields only: type, class, hash, contribution, status, tier path.
-              Full dossiers stay Root-only.</p>
-            </div>
-          </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-500/15 border border-green-500/40 text-green-400 font-bold text-xs grid place-items-center">5</span>
-            <div>
-              <div class="text-zinc-200 font-medium">Find your node_hash &amp; unlock skills</div>
-              <p class="mt-1 mb-4">After admission, open <a class="text-green-400 font-semibold hover:underline" href="/lookup/">/lookup</a>, confirm the same <span class="mono">@handle</span>, and copy your public <span class="mono">node_hash</span>. Use that session on <a class="text-green-400 hover:underline" href="/skills/">/skills</a> to unlock operator mode.</p>
-            </div>
-          </li>
-          <li class="flex gap-3">
-            <span class="flex-shrink-0 w-7 h-7 rounded-full bg-green-500/15 border border-green-500/40 text-green-400 font-bold text-xs grid place-items-center">6</span>
-            <div>
-              <div class="text-zinc-200 font-medium">Progress by contribution</div>
-              <p class="mt-1">Path: <strong class="text-zinc-300">Observer → Node Operator → Guardian → Architect</strong>.
-              Super Node is Root-appointed only. Promotion is contribution-based, not purchase.</p>
-            </div>
-          </li>
-        </ol>
-        <div class="mt-6 flex flex-wrap gap-3">
-          <a href="/beta" class="inline-block bg-green-500 hover:bg-green-400 text-black font-bold px-5 py-2.5 rounded-xl text-sm">Start Join Evaluation</a>
-          <a href="https://apply.nun.nexus/health" class="inline-block border border-zinc-600 text-zinc-400 hover:border-green-500/40 px-5 py-2.5 rounded-xl text-sm mono">apply health ↗</a>
+        <div class="card p-6">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-semibold text-cyan-400">Super Node 0 · Samsung S25 Ultra</h3>
+            <span class="text-xs mono text-zinc-500">L0 Mobile Edge</span>
+          </div>
+          <ul class="text-sm text-zinc-400 space-y-2">
+            <li>• <strong class="text-zinc-200">Role:</strong> Mobile Root authority, biometric field command, Termux edge runtime</li>
+            <li>• <strong class="text-zinc-200">Mesh Link:</strong> Ed25519 verified peer over Wi-Fi SSH + USB/ADB fallback</li>
+            <li>• <strong class="text-zinc-200">Focus:</strong> Active USB/Wi-Fi link stabilization and Era Three edge inference rollout</li>
+          </ul>
         </div>
       </div>
 
-      <!-- Unified system -->
-      <div class="card p-7 md:p-8 mb-5">
-        <h3 class="text-xl font-bold text-green-400 mb-4">2. One unified system (how it connects)</h3>
-        <div class="grid md:grid-cols-2 gap-4 text-sm text-zinc-400">
-          <div class="rounded-xl border border-white/5 bg-black/30 p-4">
-            <div class="text-green-400 font-semibold mb-2">Public surface</div>
-            <p>nun.nexus · status.json · nodes-public.json · skills · tangle-public · beta form. Anyone can verify Mesh health without secrets.</p>
+      <!-- Data Flow Banner -->
+      <div class="card p-5 border-cyan-500/20">
+        <div class="text-xs mono uppercase tracking-wider text-cyan-400 mb-3">Sanitized Publishing Pipeline (Private → Public)</div>
+        <div class="grid sm:grid-cols-4 gap-3 text-xs mono">
+          <div class="p-3 rounded-xl bg-black/50 border border-rose-500/25">
+            <div class="text-rose-300 font-semibold mb-1">1. Nun-root (PRIVATE)</div>
+            <div class="text-zinc-500">Secrets, private ledger, admit scripts. Never public.</div>
           </div>
-          <div class="rounded-xl border border-white/5 bg-black/30 p-4">
-            <div class="text-cyan-400 font-semibold mb-2">Dual Root command</div>
-            <p><strong class="text-zinc-300">SN0</strong> Samsung S25 Ultra (mobile Root / Termux) · <strong class="text-zinc-300">SN2</strong> Ubuntu always-on onboarding, auto-admit, publish, Command Center.</p>
+          <div class="p-3 rounded-xl bg-black/50 border border-amber-500/25">
+            <div class="text-amber-300 font-semibold mb-1">2. Sanitizer &amp; Guard</div>
+            <div class="text-zinc-500">Merge-only export + pre-push secret &amp; JSON gate.</div>
           </div>
-          <div class="rounded-xl border border-white/5 bg-black/30 p-4">
-            <div class="text-violet-300 font-semibold mb-2">Omni-Mesh Tangle</div>
-            <p>DAG-style tips (heartbeat, work_ack, join_confirm) link events across nodes. Public slice is sanitized; private tips stay on Super Node hosts.</p>
+          <div class="p-3 rounded-xl bg-black/50 border border-green-500/25">
+            <div class="text-green-300 font-semibold mb-1">3. bis3946.github.io</div>
+            <div class="text-zinc-500">Public static site &amp; sanitized JSON feeds only.</div>
           </div>
-          <div class="rounded-xl border border-white/5 bg-black/30 p-4">
-            <div class="text-pink-400 font-semibold mb-2">Cognitive & security layers</div>
-            <p><strong class="text-zinc-300">Ana</strong> Mesh cognitive layer (public phase) · <strong class="text-zinc-300">AegisNet ImmuneOS</strong> resilience posture · <strong class="text-zinc-300">Melek</strong> digital anchor cycles — coordinated under Schema V6 + Rule of Three.</p>
-          </div>
-        </div>
-        <p class="text-xs text-zinc-500 mt-4 mono">Truth = live JSON on nun.nexus · Governance = Root @bis3946 · CSO Super Node @oovelma · updated 2026-08-09T09:37:28Z</p>
-      </div>
-
-      <!-- Skills + Grok @ -->
-      <div class="card p-7 md:p-8 mb-5">
-        <h3 class="text-xl font-bold text-green-400 mb-4">3. NuN Skills · using them after you join with your @</h3>
-        <div class="space-y-3 text-sm text-zinc-400 leading-relaxed">
-          <p>After you join with your <strong class="text-zinc-200">X handle (@)</strong> and are admitted (or while learning as a candidate):</p>
-          <ol class="list-decimal list-inside space-y-2">
-            <li>Open the <a class="text-green-400 hover:underline" href="/skills/">Node Skills catalog</a> and pick a skill band (ops, mesh, ana, …).</li>
-            <li>Open <a class="text-green-400 hover:underline" href="/skills/grok-nun-node.md">Grok NuN Node Operator</a> (or the catalog prompt).</li>
-            <li>In <strong class="text-zinc-200">Grok</strong>, start a chat and paste the system/skill prompt. Tell Grok your <code class="text-zinc-500">@handle</code> and that you are a NuN Mesh node (or candidate).</li>
-            <li>Ask Grok to load live truth: <code class="text-zinc-500">https://nun.nexus/status.json</code> and the public ledger.</li>
-            <li>Use plain commands: <code class="text-green-500/90">/nun-status</code> · <code class="text-green-500/90">/nun-mesh-health</code> · <code class="text-green-500/90">/nun-join-guide</code> · <code class="text-green-500/90">/nun-roadmap</code> · <code class="text-green-500/90">/nun-contribute</code>.</li>
-            <li>Accept only work in your capability band; report publicly safe results. Never request or paste Root keys.</li>
-          </ol>
-          <p class="text-zinc-500 text-xs">Skills never unlock ASI trajectory or private dossiers. Root veto remains @bis3946 only.</p>
-        </div>
-        <div class="mt-5 flex flex-wrap gap-3">
-          <a href="/skills/" class="inline-block bg-green-500/15 border border-green-500/40 text-green-400 font-semibold px-5 py-2.5 rounded-xl text-sm hover:bg-green-500/25">Browse all skills</a>
-          <a href="/skills/grok-nun-node.md" class="inline-block border border-zinc-600 text-zinc-300 px-5 py-2.5 rounded-xl text-sm hover:border-green-500/40">Full Grok skill markdown</a>
-        </div>
-      </div>
-
-      <!-- Tangle deep -->
-      <div class="card p-7 md:p-8 mb-5">
-        <h3 class="text-xl font-bold text-green-400 mb-4">4. Omni-Mesh Tangle · what nodes emit</h3>
-        <p class="text-sm text-zinc-400 mb-4 leading-relaxed">
-          The Tangle is a lightweight directed acyclic graph of <em>tips</em>. Each tip can reference 1–2 parent tips.
-          It coordinates join confirmations, work assignment, and heartbeats without exposing private ledgers.
-        </p>
-        <div class="overflow-x-auto">
-          <table class="w-full text-left text-sm">
-            <thead>
-              <tr class="text-xs text-zinc-500 border-b border-white/10">
-                <th class="py-2 pr-4">Kind</th>
-                <th class="py-2 pr-4">Who</th>
-                <th class="py-2">Meaning</th>
-              </tr>
-            </thead>
-            <tbody class="text-zinc-400">
-              <tr class="border-b border-white/5"><td class="py-2 pr-4 mono text-green-400">heartbeat</td><td class="pr-4">any node</td><td>I am alive on the Mesh</td></tr>
-              <tr class="border-b border-white/5"><td class="py-2 pr-4 mono text-green-400">work_ack</td><td class="pr-4">operator+</td><td>I accepted / finished a work package</td></tr>
-              <tr class="border-b border-white/5"><td class="py-2 pr-4 mono text-green-400">health</td><td class="pr-4">any node</td><td>Public-safe health note</td></tr>
-              <tr class="border-b border-white/5"><td class="py-2 pr-4 mono text-green-400">learn_note</td><td class="pr-4">any node</td><td>Contribution / learning note</td></tr>
-              <tr class="border-b border-white/5"><td class="py-2 pr-4 mono text-amber-400">join_confirm</td><td class="pr-4">SN2 / Root</td><td>Application admitted path</td></tr>
-              <tr><td class="py-2 pr-4 mono text-amber-400">work_assign</td><td class="pr-4">SN2 / Root</td><td>Task seeded to capability band</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <a href="/tangle-public.json" class="inline-block mt-4 text-sm text-cyan-400 mono hover:underline">Read live public tips →</a>
-      </div>
-
-      <!-- Benefits -->
-      <div class="card p-7 md:p-8">
-        <h3 class="text-xl font-bold text-green-400 mb-4">5. Benefits of being a NuN node</h3>
-        <div class="grid md:grid-cols-2 gap-4 text-sm">
-          <div class="rounded-xl border border-green-500/15 p-4">
-            <div class="font-semibold text-zinc-100 mb-1">Verified Mesh membership</div>
-            <p class="text-zinc-400">Privacy-preserving place on the public Node Tangle ledger others can verify.</p>
-          </div>
-          <div class="rounded-xl border border-green-500/15 p-4">
-            <div class="font-semibold text-zinc-100 mb-1">Tiered growth path</div>
-            <p class="text-zinc-400">Observer → Operator → Guardian → Architect through real contribution, not purchase.</p>
-          </div>
-          <div class="rounded-xl border border-green-500/15 p-4">
-            <div class="font-semibold text-zinc-100 mb-1">Skill-powered agents</div>
-            <p class="text-zinc-400">Use published NuN Skills in Grok / Termux to stay aligned with live Mesh truth.</p>
-          </div>
-          <div class="rounded-xl border border-green-500/15 p-4">
-            <div class="font-semibold text-zinc-100 mb-1">Work packages</div>
-            <p class="text-zinc-400">Optional capability-band tasks (ops, research, security, ana, melek, mesh) from SN2 self-improve cycles.</p>
-          </div>
-          <div class="rounded-xl border border-green-500/15 p-4">
-            <div class="font-semibold text-zinc-100 mb-1">ImmuneOS-aligned design</div>
-            <p class="text-zinc-400">Security and recovery treated as first-class Mesh goals; anomaly reporting without exploit culture.</p>
-          </div>
-          <div class="rounded-xl border border-green-500/15 p-4">
-            <div class="font-semibold text-zinc-100 mb-1">Sovereign dual Root</div>
-            <p class="text-zinc-400">Always-on SN2 + mobile SN0 continuity — Mesh does not depend on a single laptop session.</p>
+          <div class="p-3 rounded-xl bg-black/50 border border-cyan-500/25">
+            <div class="text-cyan-300 font-semibold mb-1">4. Cloudflare Edge</div>
+            <div class="text-zinc-500">Proxies nun.nexus + Named Tunnel to SN2 APIs.</div>
           </div>
         </div>
       </div>
     </section>
-    <!-- NUN_GUIDE_END -->
 
-    <section id="skills" class="mb-16">
+    <!-- Roadmap: Era Two -> Era Three -->
+    <section id="roadmap" class="mb-20">
       <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
         <div>
-          <div class="section-kicker">For Mesh nodes</div>
-          <h2 class="text-3xl font-bold text-green-400">Node Skills</h2>
-          <p class="text-sm text-zinc-400 mt-2 max-w-xl">Public-safe skills nodes can use with Grok, Termux, or local agents. No Root secrets.</p>
+          <div class="section-kicker">Execution Timeline · Updated 2026-12-03</div>
+          <h2 class="text-3xl font-bold text-white">Roadmap · Era Two → Era Three</h2>
         </div>
-        <a href="/skills/" class="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300 border border-green-500/30 rounded-xl px-4 py-2 hover:bg-green-500/10 transition">
-          Full catalog →
-        </a>
+        <span class="text-xs mono text-cyan-300 px-3 py-1 rounded-full border border-cyan-500/30 bg-cyan-500/10">Functional Prototype Target: 2026-12-23</span>
       </div>
-      <div id="home-skills-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mb-5">
-        <!-- populated from /skills/index.json -->
-      </div>
-      <div class="card p-5 flex flex-wrap items-center justify-between gap-3">
-        <div class="text-sm text-zinc-400">
-          <span class="text-green-400 font-semibold mono" id="home-skill-count">—</span> skills published ·
-          paste <a class="text-green-400 hover:underline" href="/skills/grok-nun-node.md">Grok NuN Node Operator</a> into Grok
+
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="card p-5">
+          <div class="text-xs mono uppercase tracking-wider text-green-400 mb-3">● Completed (Verified)</div>
+          <ul class="text-sm text-zinc-400 space-y-2.5">
+            <li>✓ Private/public dual-repo boundary + Cloudflare edge routing</li>
+            <li>✓ Command Center <code class="text-green-300">v0.10.3</code> + Named Tunnel HA</li>
+            <li>✓ Ed25519 IP-independent Omni-Mesh + Root-gated admission</li>
+            <li>✓ <code class="text-green-300">aegisnet-hsm</code> (SoftHSM + ML-DSA-65) on crates.io</li>
+            <li>✓ Local Qwen3.5-2B kernel + thermal-guarded self-learning</li>
+            <li>✓ LiGi v3.1 prototype (45/45 tests) + initial optical trial</li>
+          </ul>
         </div>
-        <div class="flex flex-wrap gap-2">
-          <a href="/skills/" class="text-xs font-bold bg-green-500 text-black px-4 py-2 rounded-lg hover:bg-green-400">Open skills hub</a>
-          <a href="/skills/index.json" class="text-xs font-medium border border-zinc-600 text-zinc-300 px-4 py-2 rounded-lg mono hover:border-green-500/40">index.json</a>
+
+        <div class="card p-5 border-cyan-500/25">
+          <div class="text-xs mono uppercase tracking-wider text-cyan-400 mb-3">◐ Active Now (Dec 2026)</div>
+          <ul class="text-sm text-zinc-300 space-y-2.5">
+            <li>→ <strong class="text-white">SN0 ↔ SN2 sync:</strong> USB/Wi-Fi edge stabilization on S25 Ultra</li>
+            <li>→ <strong class="text-white">NuN Companion App:</strong> Dedicated operator &amp; node application</li>
+            <li>→ <strong class="text-white">nun.nexus Portal:</strong> Live Layer A/B telemetry &amp; automated sanitized publish</li>
+            <li>→ <strong class="text-white">Integration:</strong> End-to-end Functional Prototype (2026-12-23)</li>
+          </ul>
+        </div>
+
+        <div class="card p-5 border-violet-500/25">
+          <div class="text-xs mono uppercase tracking-wider text-violet-300 mb-3">○ Next (Era Three)</div>
+          <ul class="text-sm text-zinc-400 space-y-2.5">
+            <li>• Event-triggered edge Active Inference loop (15W envelope)</li>
+            <li>• LiGi M4 real screen-to-camera benchmark suite</li>
+            <li>• Standalone AegisNet ImmuneOS companion &amp; Android SKU</li>
+            <li>• Multi-node Tangle recovery &amp; public capability work board</li>
+          </ul>
         </div>
       </div>
-      <p class="mt-3 text-xs text-zinc-600 mono">Catalog updated 2026-08-09T09:05:20Z</p>
     </section>
 
-    <section id="tangle" class="mb-16">
-      <div class="section-kicker">Protocol</div>
-      <h2 class="text-3xl font-bold text-green-400 mb-6">Omni-Mesh Tangle</h2>
-      <div class="grid md:grid-cols-2 gap-4">
-        <div class="card p-7">
-          <h3 class="text-lg font-semibold text-green-400 mb-3">NuN-Omni-Mesh-Tangle-v1</h3>
-          <p class="text-sm text-zinc-400 leading-relaxed mb-4">
-            Lightweight DAG tips for join confirmations, work assigns, and heartbeats.
-            Public tip slice is sanitized — no dossiers, no keys.
-          </p>
-          <a href="/tangle-public.json" class="inline-flex text-sm font-semibold text-cyan-400 mono hover:underline">/tangle-public.json →</a>
+    <!-- Layer B — Research & Governance Transparency -->
+    <section id="research" class="mb-20">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="section-kicker">Layer B · Long-Horizon Research &amp; Safety Locks</div>
+          <h2 class="text-3xl font-bold text-white">Ana Cognition &amp; Research Transparency</h2>
         </div>
-        <div class="card p-7">
-          <h3 class="text-lg font-semibold text-violet-300 mb-3">Node-emit kinds</h3>
-          <div class="flex flex-wrap gap-2 text-xs mono">
-            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">heartbeat</span>
-            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">work_ack</span>
-            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">health</span>
-            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">learn_note</span>
+        <span class="badge-layer-b">◆ Layer B · Conceptual / Roadmap</span>
+      </div>
+
+      <div class="card-research p-6 mb-4">
+        <div class="flex flex-wrap items-center gap-3 mb-3">
+          <span class="font-semibold text-white">Ana AGI Orchestrator</span>
+          <span class="text-xs mono px-2.5 py-0.5 rounded-full border border-green-500/30 bg-green-500/10 text-green-300" id="ana-status-pill">active · ERA_TWO_TO_THREE</span>
+          <span class="text-xs mono px-2.5 py-0.5 rounded-full border border-rose-500/35 bg-rose-500/10 text-rose-300">ASI LOCKED (public_mesh_asi: false)</span>
+        </div>
+        <p class="text-sm text-zinc-400 max-w-4xl leading-relaxed mb-4">
+          <strong class="text-zinc-200">Ana AGI</strong> operates as the sovereign multi-agent orchestrator on SN2 under strict human Root authority (<code class="text-green-300">@bis3946</code>), Active Inference guardrails, and an Obsidian-first memory ledger.
+          <strong class="text-violet-300">Ana ASI</strong> remains explicitly <strong class="text-rose-300">LOCKED</strong> — never claimed as unlocked on the public mesh.
+        </p>
+        <div class="grid sm:grid-cols-3 gap-3 text-xs mono">
+          <div class="p-3 rounded-xl bg-black/40 border border-violet-500/20">
+            <div class="text-zinc-500 mb-1">PHASE</div>
+            <div class="text-violet-200 font-semibold" id="ana-phase">ERA_TWO_TO_THREE</div>
+            <div class="text-zinc-500 mt-1" id="ana-phase-label">Sovereign orchestration on SN2</div>
           </div>
-          <p class="text-xs text-zinc-500 mt-4">Root/SN2 only: join_confirm · work_assign · promote_note</p>
+          <div class="p-3 rounded-xl bg-black/40 border border-violet-500/20">
+            <div class="text-zinc-500 mb-1">TRAJECTORY</div>
+            <div class="text-rose-300 font-semibold" id="ana-trajectory">Ana ASI (LOCKED)</div>
+            <div class="text-zinc-500 mt-1">Human-only gate for spend, identity, ASI</div>
+          </div>
+          <div class="p-3 rounded-xl bg-black/40 border border-violet-500/20">
+            <div class="text-zinc-500 mb-1">ROADMAP LEDGERS</div>
+            <div class="text-zinc-300 font-semibold">NuN Blockchain / ImmuneOS OS</div>
+            <div class="text-zinc-500 mt-1">Documented roadmap — not live public chain</div>
+          </div>
         </div>
       </div>
     </section>
-<!-- NUN_SKILLS_END -->
 
+    <!-- Node Skills -->
+    <section id="skills" class="mb-20">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="section-kicker">Agent &amp; Node Capabilities</div>
+          <h2 class="text-3xl font-bold text-white">Published Node Skills</h2>
+        </div>
+        <div class="text-xs mono text-zinc-400">
+          <span class="text-green-400 font-semibold" id="home-skill-count">—</span> skills published ·
+          <a href="/skills/" class="text-cyan-400 hover:underline">Open full catalog →</a>
+        </div>
+      </div>
+      <div id="home-skills-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+    </section>
 
-    <section id="join" class="mb-12">
-      <h2 class="text-3xl font-bold text-green-400 mb-6">Join the Mesh</h2>
-      <div class="card p-8 text-center">
-        <p class="text-zinc-400 mb-6 max-w-xl mx-auto text-sm">Truthful evaluation on <a class="text-green-400 hover:underline" href="/beta">/beta</a>. Starting tier is assigned by investigation. Super Node is Root-appointed only. The URL apply.nun.nexus is the live POST relay (not a form page) — use /beta to join.</p>
-        <a href="/beta" class="inline-block bg-green-500 hover:bg-green-400 text-black font-bold px-10 py-3.5 rounded-2xl transition">Start Join Evaluation</a>
-        <div class="mt-7 text-sm text-zinc-500 space-y-1">
-          <div>Root Authority: <a href="https://x.com/bis3946" class="text-green-400 hover:underline" target="_blank" rel="noopener">@bis3946</a></div>
-          <div>Super Node: <a href="https://x.com/oovelma" class="text-green-400 hover:underline" target="_blank" rel="noopener">@oovelma</a></div>
+    <!-- Public Ecosystem Hub & Raw Feeds -->
+    <section id="ecosystem" class="mb-20">
+      <div class="section-kicker">Public Endpoints &amp; Machine-Readable Feeds</div>
+      <h2 class="text-3xl font-bold text-white mb-5">Ecosystem Hub</h2>
+      <div class="card p-6">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-5 text-sm">
+          <a href="https://github.com/bis3946/nun-omni-mesh-onboarding" target="_blank" rel="noopener" class="p-3.5 rounded-xl bg-black/40 border border-green-500/20 hover:border-green-400/50 transition">
+            <div class="font-semibold text-green-400 mono">onboarding repo ↗</div>
+            <div class="text-xs text-zinc-500 mt-1">Public node setup &amp; M2M protocol</div>
+          </a>
+          <a href="https://cc.nun.nexus" target="_blank" rel="noopener" class="p-3.5 rounded-xl bg-black/40 border border-cyan-500/20 hover:border-cyan-400/50 transition">
+            <div class="font-semibold text-cyan-400 mono">cc.nun.nexus ↗</div>
+            <div class="text-xs text-zinc-500 mt-1">SN2 Command Center (operators)</div>
+          </a>
+          <a href="https://crates.io/crates/aegisnet-hsm" target="_blank" rel="noopener" class="p-3.5 rounded-xl bg-black/40 border border-amber-500/20 hover:border-amber-400/50 transition">
+            <div class="font-semibold text-amber-300 mono">aegisnet-hsm ↗</div>
+            <div class="text-xs text-zinc-500 mt-1">Rust PQC / SoftHSM crate</div>
+          </a>
+          <a href="/nun-x-cards/" class="p-3.5 rounded-xl bg-black/40 border border-violet-500/20 hover:border-violet-400/50 transition">
+            <div class="font-semibold text-violet-300 mono">nun-x-cards →</div>
+            <div class="text-xs text-zinc-500 mt-1">NuN visual card series</div>
+          </a>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-zinc-800/80 text-xs mono">
+          <a href="/status.json" class="px-3 py-1.5 rounded-lg border border-cyan-500/25 bg-cyan-500/5 text-cyan-300 hover:bg-cyan-500/10">status.json</a>
+          <a href="/nodes-public.json" class="px-3 py-1.5 rounded-lg border border-green-500/25 bg-green-500/5 text-green-300 hover:bg-green-500/10">nodes-public.json</a>
+          <a href="/tangle-public.json" class="px-3 py-1.5 rounded-lg border border-violet-500/25 bg-violet-500/5 text-violet-300 hover:bg-violet-500/10">tangle-public.json</a>
+          <a href="/skills/index.json" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-zinc-300 hover:border-zinc-500">skills/index.json</a>
+          <a href="/handle-index.json" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-zinc-300 hover:border-zinc-500">handle-index.json</a>
+          <a href="/schema/orchestrator/v6.json" class="px-3 py-1.5 rounded-lg border border-zinc-700 text-zinc-300 hover:border-zinc-500">schema/v6.json</a>
+          <a href="/lookup/" class="px-3 py-1.5 rounded-lg border border-green-500/25 bg-green-500/5 text-green-300 hover:bg-green-500/10">find my node_hash →</a>
         </div>
       </div>
     </section>
+
+    <!-- Join the Mesh -->
+    <section id="join" class="mb-8">
+      <div class="card p-8 border-green-500/25 bg-gradient-to-br from-green-500/10 via-transparent to-cyan-500/10">
+        <div class="section-kicker">Controlled Admission · Tier Path: Observer → Operator → Guardian → Architect</div>
+        <h2 class="text-3xl font-bold text-white mb-3">Join the NuN Omni-Mesh</h2>
+        <p class="text-sm text-zinc-400 max-w-2xl mb-6">
+          Every node joins through a verified admission flow. Private contact details stay in <code class="text-zinc-300">Nun-root</code>; only your anonymized <code class="text-green-300">node_hash</code> and tier appear on the public ledger.
+        </p>
+        <div class="grid sm:grid-cols-3 gap-3 mb-6 text-xs mono">
+          <div class="p-3.5 rounded-xl bg-black/50 border border-zinc-800">
+            <span class="text-green-400 font-bold">01. Apply</span>
+            <p class="text-zinc-400 mt-1">Submit your handle and node role at <code class="text-zinc-200">/beta/</code>.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-black/50 border border-zinc-800">
+            <span class="text-cyan-400 font-bold">02. Verify Hash</span>
+            <p class="text-zinc-400 mt-1">Look up your admitted <code class="text-zinc-200">node_hash</code> at <code class="text-zinc-200">/lookup/</code>.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-black/50 border border-zinc-800">
+            <span class="text-violet-300 font-bold">03. Connect</span>
+            <p class="text-zinc-400 mt-1">Follow <code class="text-zinc-200">nun-omni-mesh-onboarding</code> to connect via <code class="text-zinc-200">api.nun.nexus</code>.</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="/beta/" class="px-5 py-3 rounded-xl bg-green-500 text-black font-semibold text-sm hover:bg-green-400 transition">Open Join Form (/beta/)</a>
+          <a href="/lookup/" class="px-5 py-3 rounded-xl border border-green-500/30 text-green-300 font-medium text-sm hover:bg-green-500/10 transition">Lookup My Node Hash</a>
+          <a href="https://github.com/bis3946/nun-omni-mesh-onboarding" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl border border-zinc-700 text-zinc-300 font-medium text-sm hover:border-zinc-500 transition">Onboarding Guide ↗</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
-  <footer class="border-t border-green-500/15 py-10 text-center text-sm text-zinc-600">
-    <p class="text-zinc-500">Sigl 3946 active · Root Authority: Bojan Petar Milanović · Super Node @oovelma</p>
-    <p class="mt-2 flex flex-wrap justify-center gap-4 text-xs mono">
-      <a class="text-green-500/80 hover:text-green-400" href="/skills/">skills</a>
-      <a class="text-green-500/80 hover:text-green-400" href="/status.json">status.json</a>
-      <a class="text-green-500/80 hover:text-green-400" href="/nodes-public.json">nodes-public.json</a>
-      <a class="text-green-500/80 hover:text-green-400" href="/tangle-public.json">tangle</a>
+  <footer class="border-t border-green-500/15 py-10 text-center text-sm text-zinc-500">
+    <p class="flex flex-wrap justify-center gap-4 mono text-xs">
+      <a class="text-green-400/80 hover:text-green-300" href="/status.json">status.json</a>
+      <a class="text-green-400/80 hover:text-green-300" href="/nodes-public.json">nodes-public.json</a>
+      <a class="text-violet-300/80 hover:text-violet-200" href="/tangle-public.json">tangle-public.json</a>
+      <a class="text-cyan-400/80 hover:text-cyan-300" href="https://api.nun.nexus/api/health" target="_blank" rel="noopener">api.nun.nexus/health</a>
+      <a class="text-zinc-400 hover:text-zinc-200" href="https://github.com/bis3946" target="_blank" rel="noopener">github.com/bis3946</a>
     </p>
-    <p class="mt-2 mono text-xs text-zinc-700">nun.nexus · production · dual command</p>
+    <p class="mt-3 mono text-xs text-zinc-600">NuN Nexus of Unity · Root Authority @bis3946 · Cloudflare Edge · ASI LOCKED</p>
   </footer>
+
 
   <script>
     const TEST_HASHES = new Set([
@@ -1111,7 +1077,7 @@
           const d = await stRes.json();
           statusLive = d;
           const set = (id, v) => { const el = document.getElementById(id); if (el && v != null) el.textContent = v; };
-          set('nav-status', d.status || 'ONLINE');
+          // nav-status managed by probeLiveSn2()
           if (d.lattice_beacon) {
             set('m-phase', d.lattice_beacon.phase || '5.5');
             set('hero-phase', d.lattice_beacon.phase || '5.5');
@@ -1228,6 +1194,45 @@
         .catch(() => {
           grid.innerHTML = '<p class="text-zinc-500 text-sm col-span-full">Skills catalog loading… <a class="text-green-400" href="/skills/">Open hub</a></p>';
         });
+    })();
+  </script>
+
+
+  <script>
+    // Live SN2 Control Plane probe (CORS enabled for https://nun.nexus, falls back cleanly to SNAPSHOT)
+    (function probeLiveSn2() {
+      const navEl = document.getElementById('nav-status');
+      const dotEl = document.getElementById('sn2-live-dot');
+      const badgeEl = document.getElementById('sn2-live-badge');
+      const verEl = document.getElementById('hero-cc-ver');
+      const srcEl = document.getElementById('hero-sn2-source');
+      const verifyEl = document.getElementById('verify-cc-status');
+
+      async function check() {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 3500);
+        try {
+          const res = await fetch('https://api.nun.nexus/api/health', { cache: 'no-store', signal: ctrl.signal });
+          clearTimeout(timer);
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const h = await res.json();
+          const v = h.version ? ('v' + String(h.version).replace(/^v/, '')) : 'v0.10.3';
+          if (navEl) navEl.textContent = 'LIVE · SN2 ' + v;
+          if (verEl) verEl.textContent = v;
+          if (srcEl) srcEl.textContent = 'LIVE via api.nun.nexus (' + (h.node || 'SN2') + ')';
+          if (verifyEl) { verifyEl.textContent = 'LIVE ' + v; verifyEl.className = 'text-xs mono text-green-400'; }
+          if (dotEl) dotEl.className = 'live-dot';
+        } catch (_) {
+          clearTimeout(timer);
+          if (navEl) navEl.textContent = 'SNAPSHOT · 2026-12-03';
+          if (srcEl) srcEl.textContent = 'Snapshot fallback (status.json)';
+          if (verifyEl) { verifyEl.textContent = 'SNAPSHOT'; verifyEl.className = 'text-xs mono text-amber-300'; }
+          if (dotEl) dotEl.className = 'live-dot-amber';
+          if (badgeEl) badgeEl.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-500/30 bg-amber-500/10 text-xs mono text-amber-200';
+        }
+      }
+      check();
+      setInterval(check, 30000);
     })();
   </script>
 
