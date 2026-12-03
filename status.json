@@ -1,6 +1,6 @@
 {
   "status": "ONLINE",
-  "timestamp": "2026-12-03T18:50:00Z",
+  "timestamp": "2026-12-03T20:26:00Z",
   "environment": "production",
   "domain": "nun.nexus",
   "epoch": "ERA_TWO_SWARM_EXPANSION",
@@ -44,24 +44,48 @@
     "aegisnet_hsm": {
       "status": "published",
       "latest_version": "0.3.1-beta",
-      "features": ["SoftHSM 2.6.1 (SN2 + SN0)", "ML-DSA-65 post-quantum signing alongside RSA"],
+      "features": [
+        "SoftHSM 2.6.1 (SN2 + SN0)",
+        "ML-DSA-65 post-quantum signing alongside RSA"
+      ],
       "crates_url": "https://crates.io/crates/aegisnet-hsm"
     },
     "omni_mesh": {
       "identity": "Ed25519 node_id independent of IP",
       "admission": "Root-gated approval (unknown keys never auto-join)",
-      "transports": ["Wi-Fi SSH", "USB/ADB", "LAN/TCP", "WireGuard/Relay"]
+      "transports": [
+        "Wi-Fi SSH",
+        "USB/ADB",
+        "LAN/TCP",
+        "WireGuard/Relay"
+      ]
     },
     "ligi_protocol": {
       "version": "v3.1-functional",
       "status": "software prototype + initial optical trial",
-      "stack": ["LT Fountain Code", "AES-256-GCM", "Ed25519", "ML-KEM-1024"],
+      "stack": [
+        "LT Fountain Code",
+        "AES-256-GCM",
+        "Ed25519",
+        "ML-KEM-1024"
+      ],
       "tests": "45/45 passing (.venv-pq)"
     },
     "local_ai_kernel": {
       "engine": "llama.cpp (llama-server)",
       "model": "Qwen3.5-2B Q4_K_M",
       "thermal_guard": "80C pause / 70C resume hysteresis"
+    },
+    "aegisnet_immuneos_v803": {
+      "status": "functional_baseline_verified",
+      "test_suite": "16/16 passing (pytest + unittest)",
+      "cycle_check": "9-layer entangled cycle PASS (VFE=0.000780, 144 vectors locked, No-HGT=True)",
+      "source_visibility": "strictly_private",
+      "protection_tiers": {
+        "mesh_baseline": "Included free for verified NuN Nexus of Unity nodes",
+        "personal_pro": "Paid — personal host/mobile check-ups, ML-DSA-65 HSM attestation, priority review",
+        "enterprise_sovereign": "Paid — custom multi-node ImmuneOS deployment, audits, HSM/PKI, SLA"
+      }
     }
   },
   "research_layer_b": {
