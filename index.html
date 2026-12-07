@@ -704,6 +704,58 @@
     </section>
 
     <!-- Join the Mesh -->
+    <!-- NUN_SKILLS_START -->
+    <section id="skills" class="mb-16">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+        <div>
+          <div class="section-kicker">For Mesh nodes</div>
+          <h2 class="text-3xl font-bold text-green-400">Node Skills</h2>
+          <p class="text-sm text-zinc-400 mt-2 max-w-xl">Public-safe skills nodes can use with Grok, Termux, or local agents. No Root secrets.</p>
+        </div>
+        <a href="/skills/" class="inline-flex items-center gap-2 text-sm font-semibold text-green-400 hover:text-green-300 border border-green-500/30 rounded-xl px-4 py-2 hover:bg-green-500/10 transition">
+          Full catalog →
+        </a>
+      </div>
+      <div id="home-skills-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mb-5"></div>
+      <div class="card p-5 flex flex-wrap items-center justify-between gap-3">
+        <div class="text-sm text-zinc-400">
+          <span class="text-green-400 font-semibold mono" id="home-skill-count">—</span> skills published ·
+          <a class="text-green-400 hover:underline" href="/skills/grok-nun-node.md">Grok NuN Node Operator</a>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a href="/skills/" class="text-xs font-bold bg-green-500 text-black px-4 py-2 rounded-lg hover:bg-green-400">Open skills hub</a>
+          <a href="/skills/index.json" class="text-xs font-medium border border-zinc-600 text-zinc-300 px-4 py-2 rounded-lg mono hover:border-green-500/40">index.json</a>
+        </div>
+      </div>
+      <p class="mt-3 text-xs text-zinc-600 mono">Catalog updated 2026-12-03T23:06:34Z</p>
+    </section>
+
+    <section id="tangle" class="mb-16">
+      <div class="section-kicker">Protocol</div>
+      <h2 class="text-3xl font-bold text-green-400 mb-6">Omni-Mesh Tangle</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="card p-7">
+          <h3 class="text-lg font-semibold text-green-400 mb-3">NuN-Omni-Mesh-Tangle-v1</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed mb-4">
+            Lightweight DAG tips for join confirmations, work assigns, and heartbeats.
+            Public tip slice is sanitized — no dossiers, no keys.
+          </p>
+          <a href="/tangle-public.json" class="inline-flex text-sm font-semibold text-cyan-400 mono hover:underline">/tangle-public.json →</a>
+        </div>
+        <div class="card p-7">
+          <h3 class="text-lg font-semibold text-violet-300 mb-3">Node-emit kinds</h3>
+          <div class="flex flex-wrap gap-2 text-xs mono">
+            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">heartbeat</span>
+            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">work_ack</span>
+            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">health</span>
+            <span class="px-2.5 py-1 rounded-lg bg-green-500/10 border border-green-500/25 text-green-400">learn_note</span>
+          </div>
+          <p class="text-xs text-zinc-500 mt-4">Root/SN2 only: join_confirm · work_assign · promote_note</p>
+        </div>
+      </div>
+    </section>
+<!-- NUN_SKILLS_END -->
+
     <section id="join" class="mb-8">
       <div class="card p-8 border-green-500/25 bg-gradient-to-br from-green-500/10 via-transparent to-cyan-500/10">
         <div class="section-kicker">Controlled Admission · Tier Path: Observer → Operator → Guardian → Architect</div>
@@ -740,10 +792,12 @@
       <a class="text-green-400/80 hover:text-green-300" href="/status.json">status.json</a>
       <a class="text-green-400/80 hover:text-green-300" href="/nodes-public.json">nodes-public.json</a>
       <a class="text-violet-300/80 hover:text-violet-200" href="/tangle-public.json">tangle-public.json</a>
+      <a class="text-zinc-400 hover:text-zinc-200" href="/sitemap.xml">sitemap.xml</a>
       <a class="text-cyan-400/80 hover:text-cyan-300" href="https://api.nun.nexus/api/health" target="_blank" rel="noopener">api.nun.nexus/health</a>
       <a class="text-zinc-400 hover:text-zinc-200" href="https://github.com/bis3946" target="_blank" rel="noopener">github.com/bis3946</a>
     </p>
-    <p class="mt-3 mono text-xs text-zinc-600">NuN Nexus of Unity · Root Authority @bis3946 · Cloudflare Edge · ASI LOCKED</p>
+    <p class="mt-3 mono text-xs text-zinc-500">Static-export cadence: public JSON feeds (<code>status.json</code>, <code>nodes-public.json</code>, <code>tangle-public.json</code>) are Root-gated sanitized snapshots exported from Super Node 2 on node admission/release and periodic refresh (non-streaming).</p>
+    <p class="mt-2 mono text-xs text-zinc-600">NuN Nexus of Unity · Root Authority @bis3946 · Cloudflare Edge · ASI LOCKED</p>
   </footer>
 
 

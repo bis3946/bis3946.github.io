@@ -1,6 +1,6 @@
 {
   "status": "ONLINE",
-  "timestamp": "2026-12-03T20:26:00Z",
+  "timestamp": "2026-12-07T00:28:58Z",
   "environment": "production",
   "domain": "nun.nexus",
   "epoch": "ERA_TWO_SWARM_EXPANSION",
@@ -242,5 +242,11 @@
     "index": "https://nun.nexus/handle-index.json",
     "page": "https://nun.nexus/lookup/",
     "protocol": "nun-handle-v1"
+  },
+  "export_cadence": {
+    "mode": "static_sanitized_snapshot",
+    "source": "Super Node 2 (bis3946-pc) via Root-gated Nun-root -> bis3946.github.io",
+    "cadence": "Event-driven on node admission/release + periodic Root-reviewed refresh (non-streaming)",
+    "last_refreshed": "2026-12-07T00:28:58Z"
   }
 }
