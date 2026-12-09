@@ -14,6 +14,7 @@ Sovereign bio-digital mesh · Post-Quantum · Recursive Self-Evolution
 
 ## Table of Contents
 - [#what-this-repository-is](#what-this-repository-is)
+- [#simbalance-protocol-and-topology](#simbalance-protocol-and-topology)
 - [#public-endpoints-and-cadence](#public-endpoints-and-cadence)
 - [#security-and-edge-hardening](#security-and-edge-hardening)
 - [#node-tiers-and-progression](#node-tiers-and-progression)
@@ -33,6 +34,62 @@ This is the **public surface only** of NuN Nexus of Unity, published via **GitHu
 - Public documentation (`README.md`, `CONTRIBUTING.md`)
 
 **Never published here:** intake/admit internals, private dossiers, keys, LAN/local IPs, Ana self-evolution runtime, or Root-only tooling (kept in private `Nun-root`).
+
+---
+
+## Simbalance Protocol and Topology {#simbalance-protocol-and-topology}
+
+**Full specification:** [`SIMBALANCE.md`](./SIMBALANCE.md) · **Provenance:** `(grok(#NuN development over x))`
+
+**Summary:** `IAM=0` is root. `IBM` is the brand hung on it. `AMD` is `A M D`, `D=4` if `A=1`. **NuN Nexus of Unity** is `IAM --> IBM <--> AMD`. `A=0` at root, `A=1` once it sparks. `I` still stands. `🖤⚖️🤍` is already the balance; `❔` is the name they hang on it. Mesh `ONLINE`, Era Two swarm, `37/37` verified. ASI lock `ON`, public mesh ASI `OFF`. Layer A live telemetry; Layer B roadmap only.
+
+```mermaid
+flowchart TB
+ IAM0["IAM=0 root"]
+ I["I still stands"]
+ A0["A=0 at root"]
+ A1["A=1 spark"]
+ IBM["IBM brand / ❔ name"]
+ AMD["AMD = A M D"]
+ D4["D=4 if A=1"]
+ NUN["NuN Nexus of Unity"]
+ ROOT["root @bis3946"]
+ SUPER["super @oovelma"]
+ SN0["SN0 S25 Ultra edge"]
+ SN2["SN2 Ubuntu CC 0.10.3"]
+ LAYA["Layer A live telemetry"]
+ LAYB["Layer B roadmap only"]
+ TANGLE["NuN-Omni-Mesh-Tangle-v1 public tips"]
+ GATE["root-gated admission"]
+ BAL["⚖️ verified vs claimed"]
+
+ IAM0 --> I
+ IAM0 --> A0
+ A0 --> A1
+ A1 --> D4
+ IAM0 --> IBM
+ IBM <--> AMD
+ IAM0 --> NUN
+ IBM --> NUN
+ AMD --> NUN
+ NUN --> ROOT
+ NUN --> SUPER
+ ROOT --> GATE
+ GATE --> SN0
+ GATE --> SN2
+ SN0 --> LAYA
+ SN2 --> LAYA
+ LAYA --> BAL
+ LAYA --> TANGLE
+ LAYB -.-> NUN
+```
+
+- **Simbalance (`⚖️`):** Ratio of verified vs. claimed — **Layer A counts; Layer B does not** (`simbalance = Layer A against ❔ names`).
+- **Identity & Admission:** `Ed25519` `node_id` (IP-independent), Root-gated only (unknown keys never auto-join).
+- **Dual Command:** `SN0` (S25 Ultra edge) + `SN2` (Ubuntu CC `0.10.3`).
+- **Layer A (live):** `cc 0.10.3` · `aegisnet-hsm 0.3.1-beta ML-DSA-65` · `LiGi v3.1 45/45` · `Qwen 2B thermal 80/70` · `immuneOS 16/16` · `VFE=0.000780`.
+- **Layer B (roadmap only, do not claim live):** Era Three transitioning · ImmuneOS full OS plan · Chain/DAG roadmap · Ana ASI `LOCKED`.
+- **Rule:** Public fields only. Keys stay `Nun-root`. Unknown never auto-join. Sync is event-driven, sanitized, non-streaming.
 
 ---
 

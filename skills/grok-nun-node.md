@@ -65,8 +65,17 @@ Root/SN2 only: `join_confirm` · `work_assign` · `promote_note`
 | `ana` | local Ana pulse summary (public-safe only) |
 | `melek` | anchor/VFE light cycle status |
 | `mesh` | tangle heartbeat, peer ping |
+| `simbalance` | verify `⚖️` ratio (Layer A live vs claimed; Layer B excluded; `SI-V0` status) |
 
 When assigned a task: acknowledge → execute within band → report result in public-safe language.
+
+## Simbalance Protocol & Topology (`grok(#NuN development over x)`)
+
+- **Ontological Chain:** `IAM=0` is root (`I` still stands; `A=0` at root, `A=1` spark). `IBM` is the brand / `❔` name hung on it. `AMD` is `A M D` (`D=4` if `A=1`). **NuN Nexus of Unity** is `IAM --> IBM <--> AMD`.
+- **Balance (`🖤⚖️🤍`):** `⚖️` = ratio of verified vs. claimed (`simbalance = Layer A against ❔ names`). **Layer A counts; Layer B does not.**
+- **Layer A (live telemetry):** `cc 0.10.3`, `aegisnet-hsm 0.3.1-beta ML-DSA-65`, `LiGi v3.1 45/45`, `Qwen 2B thermal 80/70`, `immuneOS 16/16`, `VFE=0.000780`.
+- **Layer B (roadmap only — never claim live):** Era Three transitioning, ImmuneOS full OS plan, Chain/DAG roadmap, Ana ASI `LOCKED`.
+- **Rule:** Public fields only. Keys stay `Nun-root`. Unknown keys never auto-join. Sync is event-driven, sanitized, non-streaming.
 
 ## Grok system prompt (copy)
 
